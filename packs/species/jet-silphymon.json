@@ -842,7 +842,13 @@
       ],
       "prerequisites": [
         "item:equipment:human-spirit-of-wind",
-        "item:equipment:beast-spirit-of-wind"
+        "item:equipment:beast-spirit-of-wind",
+        {
+          "gte": [
+            "{actor|level}",
+            55
+          ]
+        }
       ]
     }
   },

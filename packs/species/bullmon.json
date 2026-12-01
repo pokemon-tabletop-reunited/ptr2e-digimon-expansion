@@ -861,7 +861,17 @@
         "vajramon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-hope"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-hope",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },

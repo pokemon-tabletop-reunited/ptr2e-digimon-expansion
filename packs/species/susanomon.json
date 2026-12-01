@@ -839,8 +839,28 @@
         "magna-garurumon"
       ],
       "prerequisites": [
-        "equipment:kaiser-greymon-dna",
-        "equipment:magna-garurumon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:kaiser-greymon-dna",
+                "item:equipment:magna-garurumon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:kaiser-greymon-dna",
+                "item:species:magna-garurumon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:kaiser-greymon",
+                "item:equipment:magna-garurumon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

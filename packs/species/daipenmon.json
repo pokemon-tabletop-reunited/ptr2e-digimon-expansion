@@ -841,7 +841,13 @@
       ],
       "prerequisites": [
         "item:equipment:human-spirit-of-ice",
-        "item:equipment:beast-spirit-of-ice"
+        "item:equipment:beast-spirit-of-ice",
+        {
+          "gte": [
+            "{actor|level}",
+            55
+          ]
+        }
       ]
     }
   },

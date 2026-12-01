@@ -888,7 +888,17 @@
         "kongoumon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-courage"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-courage",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },

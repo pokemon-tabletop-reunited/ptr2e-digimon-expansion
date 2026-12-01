@@ -835,8 +835,28 @@
         "varodurumon"
       ],
       "prerequisites": [
-        "item:equipment:bancho-leomon-dna",
-        "item:equipment:varodurumon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:bancho-leomon-dna",
+                "item:equipment:varodurumon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:bancho-leomon-dna",
+                "item:species:varodurumon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:bancho-leomon",
+                "item:equipment:varodurumon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

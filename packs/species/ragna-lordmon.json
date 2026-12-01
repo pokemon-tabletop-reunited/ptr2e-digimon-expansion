@@ -843,8 +843,28 @@
         "bryweludramon"
       ],
       "prerequisites": [
-        "item:equipment:durandamon-dna",
-        "item:equipment:bryweludramon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:bryweludramon-dna",
+                "item:equipment:durandamon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:bryweludramon-dna",
+                "item:species:durandamon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:bryweludramon",
+                "item:equipment:durandamon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },
