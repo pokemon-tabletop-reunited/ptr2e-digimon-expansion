@@ -1,0 +1,90 @@
+{
+  "folder": null,
+  "name": "Pawn Spear",
+  "type": "move",
+  "system": {
+    "_migration": {
+      "version": 0.113,
+      "previous": null
+    },
+    "slug": null,
+    "publication": {
+      "source": "Digidex",
+      "authors": [
+        "Fox"
+      ],
+      "notes": ""
+    },
+    "traits": [],
+    "actions": [
+      {
+        "name": "Pawn Spear",
+        "slug": "pawn-spear",
+        "type": "attack",
+        "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5997.png",
+        "traits": [
+          "digimon",
+          "weapon",
+          "contact",
+          "interrupt",
+          "chessmon",
+          "dash"
+        ],
+        "cost": {
+          "activation": "complex",
+          "powerPoints": 1,
+          "trigger": "",
+          "delay": null,
+          "priority": null
+        },
+        "variant": null,
+        "ephemeralVariant": false,
+        "summon": null,
+        "types": [
+          "steel"
+        ],
+        "category": "physical",
+        "contestType": "",
+        "contestEffect": "",
+        "free": true,
+        "slot": null,
+        "defaultVariant": null,
+        "flingItemId": "",
+        "offensiveStat": null,
+        "defensiveStat": null,
+        "predicate": [],
+        "description": "<p>Effect: This attack does not trigger @Trait[defensive] effects that would be triggered by @Trait[contact] attack triggers.</p><p>This weapon's @Trait[interrupt] trait becomes available via the Pyramid Formation effect.</p>",
+        "range": {
+          "target": "creature",
+          "distance": 2,
+          "unit": "m"
+        },
+        "power": 70,
+        "accuracy": 100
+      }
+    ],
+    "description": "",
+    "container": null,
+    "grade": "D"
+  },
+  "_id": "wnSJ04Z8ozyFbds3",
+  "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5997.png",
+  "effects": [],
+  "ownership": {
+    "default": 2,
+    "EClo9kX7QWK7e63b": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "ptr2e",
+    "systemVersion": "1.7.6.beta",
+    "createdTime": 1796308626957,
+    "modifiedTime": 1796308641444,
+    "lastModifiedBy": "EClo9kX7QWK7e63b",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 900000
+}
