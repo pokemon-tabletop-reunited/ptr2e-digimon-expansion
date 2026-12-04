@@ -878,7 +878,17 @@
         "roachmon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-kindness"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-kindness",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },

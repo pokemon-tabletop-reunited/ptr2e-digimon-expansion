@@ -870,8 +870,34 @@
         "tiger-vespamon"
       ],
       "prerequisites": [
-        "item:equipment:ex-veemon-dna",
-        "item:equipment:stingmon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:ex-veemon-dna",
+                "item:equipment:stingmon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:ex-veemon-dna",
+                "item:species:stingmon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:ex-veemon",
+                "item:equipment:stingmon-dna"
+              ]
+            }
+          ]
+        },
+        {
+          "gte": [
+            "{actor|level}",
+            35
+          ]
+        }
       ]
     }
   },

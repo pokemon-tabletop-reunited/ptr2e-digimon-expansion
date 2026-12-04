@@ -843,8 +843,28 @@
         "kazuchimon"
       ],
       "prerequisites": [
-        "item:equipment:fenriloogamon-dna",
-        "item:equipment:kazuchimon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:fenriloogamon-dna",
+                "item:equipment:kazuchimon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:fenriloogamon-dna",
+                "item:species:kazuchimon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:fenriloogamon",
+                "item:equipment:kazuchimon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

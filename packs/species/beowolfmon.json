@@ -829,7 +829,13 @@
       ],
       "prerequisites": [
         "item:equipment:human-spirit-of-light",
-        "item:equipment:beast-spirit-of-light"
+        "item:equipment:beast-spirit-of-light",
+        {
+          "gte": [
+            "{actor|level}",
+            55
+          ]
+        }
       ]
     }
   },

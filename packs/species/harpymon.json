@@ -877,7 +877,17 @@
         "pajiramon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-light"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-light",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },

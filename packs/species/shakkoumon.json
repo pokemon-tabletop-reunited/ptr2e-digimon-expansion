@@ -876,8 +876,34 @@
         "vikemon"
       ],
       "prerequisites": [
-        "item:equipment:angemon-dna",
-        "item:equipment:ankylomon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:angemon-dna",
+                "item:equipment:ankylomon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:angemon-dna",
+                "item:species:ankylomon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:angemon",
+                "item:equipment:ankylomon-dna"
+              ]
+            }
+          ]
+        },
+        {
+          "gte": [
+            "{actor|level}",
+            35
+          ]
+        }
       ]
     }
   },

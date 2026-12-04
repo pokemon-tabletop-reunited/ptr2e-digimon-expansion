@@ -872,6 +872,7 @@
         "mammothmon"
       ],
       "prerequisites": [
+        
         "item:equipment:digi-egg-of-courage"
       ]
     }

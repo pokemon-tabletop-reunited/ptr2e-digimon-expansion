@@ -843,9 +843,38 @@
         "xingtianmon"
       ],
       "prerequisites": [
-        "item:equipment:gokumon-dna",
-        "item:equipment:cho-hakkaimon-dna",
-        "item:equipment:sagomon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:gokumon-dna",
+                "item:equipment:cho-hakkaimon-dna",
+                "item:equipment:sagomon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:species:gokumon",
+                "item:equipment:cho-hakkaimon-dna",
+                "item:equipment:sagomon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:gokumon-dna",
+                "item:species:cho-hakkaimon",
+                "item:equipment:sagomon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:gokumon-dna",
+                "item:equipment:cho-hakkaimon-dna",
+                "item:species:sagomon"
+              ]
+            }
+          ]
+        }
       ]
     }
   },
