@@ -21,6 +21,7 @@
       "puppet",
       "jump-3"
     ],
+    "number": 5999,
     "stats": {
       "hp": 65,
       "atk": 85,
@@ -66,7 +67,7 @@
       },
       {
         "type": "swim",
-        "value": 8
+        "value": 4
       }
     ],
     "skills": [
@@ -847,9 +848,14 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "metal-empire",
+      "virus-busters"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city"
+    ],
     "node": {
       "x": 32,
       "y": 41,

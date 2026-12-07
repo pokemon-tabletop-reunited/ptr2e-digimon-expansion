@@ -22,6 +22,7 @@
       "pack-mon",
       "steel-pawn"
     ],
+    "number": 5996,
     "stats": {
       "hp": 70,
       "atk": 80,
@@ -844,7 +845,10 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "metal-empire",
+      "chessmon"
+    ],
     "genderRatio": -1,
     "habitats": [],
     "node": {

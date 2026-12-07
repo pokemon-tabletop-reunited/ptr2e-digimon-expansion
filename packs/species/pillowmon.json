@@ -17,8 +17,9 @@
       "digimon",
       "rookie",
       "vaccine",
-      "quadrupedal"
+      "quadrupedal",
     ],
+    "number": 5998,
     "stats": {
       "hp": 100,
       "atk": 40,
@@ -33,9 +34,9 @@
     ],
     "size": {
       "category": "medium",
-      "type": "height",
-      "height": 0,
-      "weight": 0
+      "type": "quad",
+      "height": 0.4,
+      "weight": 10
     },
     "diet": [],
     "abilities": {
@@ -839,9 +840,13 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city"
+    ],
     "node": {
       "x": 34,
       "y": 209,

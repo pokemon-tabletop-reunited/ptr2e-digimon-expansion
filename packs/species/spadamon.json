@@ -20,6 +20,7 @@
       "bipedal",
       "living-weapon"
     ],
+    "number": 6002,
     "stats": {
       "hp": 60,
       "atk": 75,
@@ -35,8 +36,8 @@
     "size": {
       "category": "medium",
       "type": "height",
-      "height": 0,
-      "weight": 0
+      "height": 1,
+      "weight": 65
     },
     "diet": [],
     "abilities": {
@@ -66,7 +67,7 @@
       },
       {
         "type": "swim",
-        "value": 6
+        "value": 3
       }
     ],
     "skills": [
@@ -847,9 +848,15 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "virus-busters",
+      "nature-spirits",
+      "legend-arms"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "grassland"
+    ],
     "node": {
       "x": 26,
       "y": 52,

@@ -20,6 +20,7 @@
       "bipedal",
       "tailed"
     ],
+    "number": 6006,
     "stats": {
       "hp": 50,
       "atk": 40,
@@ -35,8 +36,8 @@
     "size": {
       "category": "medium",
       "type": "height",
-      "height": 0,
-      "weight": 0
+      "height": 0.9,
+      "weight": 30
     },
     "diet": [],
     "abilities": {
@@ -66,7 +67,7 @@
       },
       {
         "type": "swim",
-        "value": 4
+        "value": 3
       }
     ],
     "skills": [
@@ -847,7 +848,10 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits",
+      "virus-busters"
+    ],
     "genderRatio": -1,
     "habitats": [],
     "node": {

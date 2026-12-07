@@ -22,6 +22,7 @@
       "ir-vision-30",
       "darkvision-10"
     ],
+    "number": 5987,
     "stats": {
       "hp": 80,
       "atk": 40,
@@ -846,9 +847,17 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits",
+      "nightmare-soldiers",
+      "dark-area",
+      "glowing-dawn"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city",
+      "cave"
+    ],
     "node": {
       "x": 32,
       "y": 43,

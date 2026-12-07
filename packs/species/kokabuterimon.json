@@ -21,6 +21,7 @@
       "horned",
       "wallclimber"
     ],
+    "number": 6004,
     "stats": {
       "hp": 70,
       "atk": 80,
@@ -36,8 +37,8 @@
     "size": {
       "category": "medium",
       "type": "height",
-      "height": 0,
-      "weight": 0
+      "height": 1.1,
+      "weight": 47
     },
     "diet": [],
     "abilities": {
@@ -67,7 +68,7 @@
       },
       {
         "type": "swim",
-        "value": 5
+        "value": 3
       }
     ],
     "skills": [
@@ -848,9 +849,13 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "forest"
+    ],
     "node": {
       "x": 29,
       "y": 86,

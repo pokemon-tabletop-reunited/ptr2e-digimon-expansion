@@ -21,6 +21,7 @@
       "rapid",
       "jump-5"
     ],
+    "number": 5994,
     "stats": {
       "hp": 50,
       "atk": 50,
@@ -63,7 +64,11 @@
     "movement": [
       {
         "type": "overland",
-        "value": 20
+        "value": 16
+      },
+      {
+        "type": "swim",
+        "value": 5
       }
     ],
     "skills": [
@@ -620,14 +625,6 @@
         "group": null
       },
       {
-        "slug": "resources",
-        "value": 10,
-        "rvs": 0,
-        "favourite": false,
-        "hidden": false,
-        "group": null
-      },
-      {
         "slug": "ride",
         "value": 1,
         "rvs": 0,
@@ -849,7 +846,9 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "metal-empire"
+    ],
     "genderRatio": -1,
     "habitats": [],
     "node": {

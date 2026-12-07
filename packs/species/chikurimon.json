@@ -21,6 +21,7 @@
       "hover",
       "volatile-bomb"
     ],
+    "number": 5986,
     "stats": {
       "hp": 80,
       "atk": 80,
@@ -35,7 +36,7 @@
     ],
     "size": {
       "category": "medium",
-      "type": "height",
+      "type": "quad",
       "height": 0.7,
       "weight": 620
     },
@@ -64,11 +65,11 @@
       },
       {
         "type": "flight",
-        "value": 10
+        "value": 11
       },
       {
         "type": "swim",
-        "value": 14
+        "value": 11
       }
     ],
     "skills": [
@@ -836,9 +837,15 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "metal-empire"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "abyss",
+      "ocean",
+      "polar"
+    ],
     "node": {
       "x": 33,
       "y": 118,
