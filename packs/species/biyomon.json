@@ -863,9 +863,19 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits",
+      "virus-busters",
+      "wind-guardians",
+      "jungle-troopers"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "forest",
+      "jungle",
+      "mountain",
+      "woodland"
+    ],
     "slug": "biyomon",
     "node": {
       "x": 28,
@@ -875,7 +885,11 @@
         "birdramon",
         "yokomon",
         "unimon",
-        "wizardmon"
+        "wizardmon",
+        "frimon",
+        "piddomon",
+        "red-veedramon",
+        "youkomon"
       ],
       "prerequisites": [
         {
@@ -910,11 +924,12 @@
               "granter": "cascade"
             },
             "reevaluateOnUpdate": true,
-            "mode": 2,
             "ignored": false,
             "inMemoryOnly": false,
             "track": false,
-            "replaceSelf": false
+            "replaceSelf": false,
+            "method": 2,
+            "phase": "initial"
           }
         ],
         "slug": null,
@@ -927,8 +942,10 @@
       },
       "disabled": false,
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "description": "",
       "origin": null,
@@ -945,13 +962,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.351",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.4.12.beta",
         "createdTime": 1767057103420,
         "modifiedTime": 1767057134210,
         "lastModifiedBy": "mK35yvCqCgiTUvKf"
-      }
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null
     }
   ],
   "_id": "Z09cCmeph05dw2E8"

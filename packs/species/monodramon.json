@@ -17,8 +17,7 @@
       "digimon",
       "vaccine",
       "rookie",
-      "bipedal",
-      "underdog"
+      "bipedal"
     ],
     "number": 5041,
     "stats": {
@@ -854,18 +853,26 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "dragons-roar",
+      "metal-empire",
+      "nature-spirits"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "mountain",
+      "cave"
+    ],
     "slug": "monodramon",
     "node": {
       "x": 30,
-      "y": 43,
+      "y": 44,
       "connected": [
         "cyclonemon",
         "deltamon",
-        "kurisarimon",
         "dorimon",
+        "hopmon",
+        "kurisarimon",
         "raptordramon",
         "strikedramon"
       ],
@@ -936,7 +943,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.359",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.2.beta",
         "createdTime": 1775552756268,

@@ -38,7 +38,7 @@
       "category": "medium",
       "type": "height",
       "height": 1.1,
-      "weight": 0
+      "weight": 32
     },
     "diet": [],
     "abilities": {
@@ -851,9 +851,16 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "jungle",
+      "field",
+      "grassland",
+      "cave"
+    ],
     "slug": "gabumon-black",
     "node": {
       "x": 33,
@@ -862,6 +869,7 @@
         "black-gatomon",
         "dobermon",
         "dorugamon",
+        "dorulumon",
         "fugamon",
         "tsumemon",
         "garurumon-black",
@@ -901,11 +909,12 @@
               "granter": "cascade"
             },
             "reevaluateOnUpdate": true,
-            "mode": 2,
             "ignored": false,
             "inMemoryOnly": false,
             "track": false,
-            "replaceSelf": false
+            "replaceSelf": false,
+            "method": 2,
+            "phase": "initial"
           }
         ],
         "slug": null,
@@ -918,8 +927,10 @@
       },
       "disabled": false,
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "description": "",
       "origin": null,
@@ -936,13 +947,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.351",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.4.12.beta",
         "createdTime": 1767097032040,
         "modifiedTime": 1767097060735,
         "lastModifiedBy": "mK35yvCqCgiTUvKf"
-      }
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null
     }
   ],
   "_id": "lhy0rvVXJXSOgQ0j"

@@ -844,14 +844,20 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "metal-empire"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "jungle",
+      "industrial"
+    ],
     "slug": "kokuwamon",
     "node": {
       "x": 31,
       "y": 40,
       "connected": [
+        "blade-kuwagamon",
         "centarumon",
         "clockmon",
         "hi-commandramon",
@@ -859,7 +865,11 @@
         "kuwagamon",
         "mekanorimon",
         "shima-unimon",
-        "waspmon"
+        "waspmon",
+        "mailbirdramon",
+        "mercurymon",
+        "rhinomon",
+        "tesla-jellymon"
       ],
       "prerequisites": [
         {
@@ -932,7 +942,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.358",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767137075883,

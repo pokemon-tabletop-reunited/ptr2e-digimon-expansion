@@ -958,21 +958,31 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "jungle",
+      "field",
+      "grassland",
+      "ruin"
+    ],
     "slug": "psychemon",
     "node": {
       "x": 35,
       "y": 90,
       "connected": [
+        "arma-lizamon",
         "astamon",
-        "mori-shellmon",
-        "tsunomon",
+        "dorulumon",
+        "gargomon",
         "garurumon",
         "kyubimon",
+        "moosemon",
+        "mori-shellmon",
         "nanimon",
-        "gargomon"
+        "tsunomon"
       ],
       "prerequisites": [
         {
@@ -1045,7 +1055,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.360",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767396303257,
