@@ -835,9 +835,29 @@
         "omnimon"
       ],
       "prerequisites": [
-        "item:equipment:black-war-greymon-dna",
-        "item:equipment:metal-garurumon-black-dna",
-        "item:species:omnimon"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:black-war-greymon-dna-dna",
+                "item:equipment:metal-garurumon-black-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:black-war-greymon-dna-dna",
+                "item:species:metal-garurumon-black"
+              ]
+            },
+            {
+              "or":[
+                "item:species:black-war-greymon-dna",
+                "item:equipment:metal-garurumon-black-dna"
+              ]
+            },
+            "item:species:omnimon"
+          ]
+        }
       ]
     }
   },

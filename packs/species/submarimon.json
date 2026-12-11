@@ -874,7 +874,17 @@
         "waru-seadramon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-reliability"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-reliability",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },

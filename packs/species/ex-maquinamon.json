@@ -828,8 +828,28 @@
         "dalphomon"
       ],
       "prerequisites": [
-        "item:equipment:metatromon-dna",
-        "item:equipment:dalphomon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:dalphomon-dna",
+                "item:equipment:metatromon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:dalphomon-dna",
+                "item:species:metatromon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:dalphomon",
+                "item:equipment:metatromon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

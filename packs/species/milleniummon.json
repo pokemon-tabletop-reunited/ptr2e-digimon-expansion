@@ -837,8 +837,28 @@
         "machinedramon"
       ],
       "prerequisites": [
-        "item:equipment:machinedramon-dna",
-        "item:equipment:kimeramon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:machinedramon-dna",
+                "item:equipment:kimeramon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:machinedramon-dna",
+                "item:species:kimeramon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:machinedramon",
+                "item:equipment:kimeramon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

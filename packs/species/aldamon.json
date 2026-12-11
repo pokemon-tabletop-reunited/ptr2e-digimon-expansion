@@ -840,7 +840,13 @@
       ],
       "prerequisites": [
         "item:equipment:human-spirit-of-flame",
-        "item:equipment:beast-spirit-of-flame"
+        "item:equipment:beast-spirit-of-flame",
+        {
+          "gte": [
+            "{actor|level}",
+            55
+          ]
+        }
       ]
     }
   },

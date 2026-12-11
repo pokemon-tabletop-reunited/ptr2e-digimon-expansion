@@ -839,8 +839,28 @@
         "dianamon"
       ],
       "prerequisites": [
-        "item:equipment:apollomon-dna",
-        "item:equipment:dianamon-dna"
+        {
+          "or":[
+            {
+              "or":[
+                "item:equipment:apollomon-dna",
+                "item:equipment:dianamon-dna"
+              ]
+            },
+            {
+              "or":[
+                "item:equipment:apollomon-dna",
+                "item:species:dianamon"
+              ]
+            },
+            {
+              "or":[
+                "item:species:apollomon",
+                "item:equipment:dianamon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },
