@@ -844,7 +844,11 @@
       "nature-spirits"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "volcano",
+      "mountain",
+      "cave"
+    ],
     "slug": "agumon-black",
     "node": {
       "x": 33,

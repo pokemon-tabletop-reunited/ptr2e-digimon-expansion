@@ -862,7 +862,11 @@
       "witchelny"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "pond",
+      "riverside",
+      "swamp"
+    ],
     "slug": "betamon",
     "node": {
       "x": 31,

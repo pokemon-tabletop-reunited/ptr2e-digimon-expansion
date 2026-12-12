@@ -854,7 +854,10 @@
       "saiyu-warriors"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "mountain",
+      "tundra"
+    ],
     "node": {
       "x": 39,
       "y": 243,
@@ -873,7 +876,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "takinmon"
   },
   "_id": "eGZeQFbcGZUs9UsH",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5616.png",
@@ -933,7 +937,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092078528,
@@ -944,6 +948,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
