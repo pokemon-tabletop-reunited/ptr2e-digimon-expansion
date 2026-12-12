@@ -844,7 +844,10 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits",
+      "wind-guardians"
+    ],
     "genderRatio": -1,
     "habitats": [],
     "slug": "gargomon",
@@ -852,6 +855,8 @@
       "x": 63,
       "y": 152,
       "connected": [
+        "antylamon-virus",
+        "arkhai-angemon",
         "catch-mamemon",
         "terriermon",
         "shoutmon",
@@ -859,7 +864,11 @@
         "mach-gaogamon",
         "psychemon",
         "rapidmon",
-        "sistermon-blanc"
+        "sistermon-blanc",
+        "lobomon",
+        "pajiramon",
+        "prairiemon",
+        "rapidmon-armour"
       ],
       "prerequisites": [
         {
@@ -874,7 +883,7 @@
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5104.png",
   "effects": [
     {
-      "name": "Signature Move",
+      "name": "Signature Moves",
       "type": "passive",
       "_id": "9KNMOkhWsoCz3uCA",
       "img": "systems/ptr2e/img/icons/effect_icon.webp",
@@ -882,7 +891,6 @@
         "changes": [
           {
             "type": "grant-item",
-            "key": "",
             "value": "Compendium.ptr2e-digimon-expansion.digimon-moves.Item.bSwSSHImIjN2xJD5",
             "predicate": [
               "item:ptr2e-digimon-expansion.digimonSpecies:gargomon"
@@ -894,7 +902,30 @@
               "granter": "cascade"
             },
             "reevaluateOnUpdate": true,
-            "mode": 2,
+            "phase": "initial",
+            "key": "",
+            "method": 2,
+            "ignored": false,
+            "inMemoryOnly": false,
+            "track": false,
+            "replaceSelf": false
+          },
+          {
+            "type": "grant-item",
+            "value": "Compendium.ptr2e-digimon-expansion.digimon-moves.Item.XoiT3GTCqUjB3AkM",
+            "predicate": [
+              "item:ptr2e-digimon-expansion.digimonSpecies:gargomon"
+            ],
+            "allowDuplicate": false,
+            "alterations": [],
+            "onDeleteActions": {
+              "grantee": "detach",
+              "granter": "cascade"
+            },
+            "reevaluateOnUpdate": true,
+            "phase": "initial",
+            "key": "",
+            "method": 2,
             "ignored": false,
             "inMemoryOnly": false,
             "track": false,
@@ -911,8 +942,10 @@
       },
       "disabled": false,
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "description": "",
       "origin": null,
@@ -929,13 +962,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.351",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
-        "systemVersion": "1.4.12.beta",
+        "systemVersion": "1.7.6.beta",
         "createdTime": 1767098835584,
-        "modifiedTime": 1767098864940,
-        "lastModifiedBy": "mK35yvCqCgiTUvKf"
-      }
+        "modifiedTime": 1796644923610,
+        "lastModifiedBy": "VGuCUKsxs9UY3xDR"
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null
     }
   ],
   "_id": "7ZLJhwLJCUehOojv"

@@ -1,0 +1,54 @@
+{
+  "name": "Lightning Lasers",
+  "type": "move",
+  "system": {
+    "_migration": {
+      "version": 0.113,
+      "previous": null
+    },
+    "slug": "lightning-lasers",
+    "publication": {
+      "source": "Digidex",
+      "authors": [
+        "Krueger"
+      ],
+      "notes": ""
+    },
+    "traits": [],
+    "actions": [
+      {
+        "name": "Lightning Lasers",
+        "slug": "random-laser",
+        "type": "attack",
+        "img": "systems/ptr2e/img/svg/electric_icon.svg",
+        "traits": [
+          "digimon",
+          "ray",
+          "electric",
+          "5-strike"
+        ],
+        "cost": {
+          "activation": "complex",
+          "powerPoints": 4
+        },
+        "types": [
+          "electric"
+        ],
+        "category": "special",
+        "free": true,
+        "predicate": [],
+        "range": {
+          "target": "cone",
+          "distance": 4,
+          "unit": "m"
+        },
+        "power": 15,
+        "accuracy": 90
+      }
+    ],
+    "grade": "D"
+  },
+  "_id": "3IUVap7MYxd1K6vu",
+  "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5603.png",
+  "effects": []
+}
