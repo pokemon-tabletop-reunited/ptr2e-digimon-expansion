@@ -826,9 +826,29 @@
       ],
       "prerequisites": [
         {
-          "gte": [
-            "{actor|level}",
-            105
+          "or":[
+            {
+              "and":[
+                "item:equipment:piedmon-dna",
+                "item:equipment:metal-seadramon-dna",
+                "item:equipment:machinedramon-dna",
+                "item:equipment:puppetmon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:piedmon",
+                "item:equipment:metal-seadramon-dna",
+                "item:equipment:machinedramon-dna",
+                "item:equipment:puppetmon-dna"
+              ]
+            },
+            {
+              "gte": [
+                "{actor|level}",
+                105
+              ]
+            }
           ]
         }
       ]

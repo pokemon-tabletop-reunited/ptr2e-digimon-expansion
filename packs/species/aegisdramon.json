@@ -848,8 +848,29 @@
         "canoweissmon"
       ],
       "prerequisites": [
-        "item:equipment:plesiomon-dna",
-        "item:equipment:metal-seadramon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:plesiomon-dna",
+                "item:equipment:metal-seadramon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:plesiomon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:metal-seadramon"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:plesiomon",
+                "item:equipment:metal-seadramon-dna"
+              ]
+            }
+          ]
+        }
+        
       ]
     }
   },

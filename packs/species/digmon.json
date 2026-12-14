@@ -891,7 +891,17 @@
         "gogmamon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-knowledge"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-knowledge",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },

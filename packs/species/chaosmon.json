@@ -830,8 +830,28 @@
         "darkdramon"
       ],
       "prerequisites": [
-        "equipment:darkdramon-dna",
-        "equipment:bancho-leomon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:bancho-leomon-dna",
+                "item:equipment:darkdramon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:bancho-leomon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:darkdramon"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:bancho-leomon",
+                "item:equipment:darkdramon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

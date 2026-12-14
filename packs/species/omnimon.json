@@ -845,8 +845,28 @@
         "victory-greymon"
       ],
       "prerequisites": [
-        "item:equipment:metal-garurumon-dna",
-        "item:equipment:war-greymon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:metal-garurumon-dna",
+                "item:equipment:war-greymon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:metal-garurumon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:war-greymon"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:metal-garurumon",
+                "item:equipment:war-greymon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

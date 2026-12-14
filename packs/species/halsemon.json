@@ -874,7 +874,17 @@
         "angewomon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-love"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-love",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },

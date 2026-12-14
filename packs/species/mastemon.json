@@ -838,8 +838,28 @@
         "lady-devimon"
       ],
       "prerequisites": [
-        "item:equipment:angewomon-dna",
-        "item:equipment:lady-devimon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:angewomon-dna",
+                "item:equipment:lady-devimon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:angewomon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:lady-devimon"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:angewomon",
+                "item:equipment:lady-devimon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

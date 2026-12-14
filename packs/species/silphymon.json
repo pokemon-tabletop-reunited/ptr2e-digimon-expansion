@@ -871,8 +871,34 @@
         "valkyrimon"
       ],
       "prerequisites": [
-        "item:equipment:aquilamon-dna",
-        "item:equipment:gatomon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:aquilamon-dna",
+                "item:equipment:gatomon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:aquilamon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:gatomon"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:aquilamon",
+                "item:equipment:gatomon-dna"
+              ]
+            }
+          ]
+        },
+        {
+          "gte": [
+            "{actor|level}",
+            40
+          ]
+        }
       ]
     }
   },

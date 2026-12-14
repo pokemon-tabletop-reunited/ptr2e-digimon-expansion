@@ -837,8 +837,28 @@
         "machinedramon"
       ],
       "prerequisites": [
-        "item:equipment:machinedramon-dna",
-        "item:equipment:kimeramon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:machinedramon-dna",
+                "item:equipment:kimeramon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:machinedramon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:kimeramon"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:machinedramon",
+                "item:equipment:kimeramon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

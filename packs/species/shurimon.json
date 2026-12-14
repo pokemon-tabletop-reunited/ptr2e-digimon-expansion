@@ -880,7 +880,17 @@
         "mummymon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-sincerity"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-sincerity",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },

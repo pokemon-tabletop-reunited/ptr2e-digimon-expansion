@@ -845,8 +845,28 @@
         "myotismon"
       ],
       "prerequisites": [
-        "item:equipment:piedmon-dna",
-        "item:equipment:myotismon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:myotismon-dna",
+                "item:equipment:piedmon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:myotismon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:piedmon"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:myotismon",
+                "item:equipment:piedmon-dna"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

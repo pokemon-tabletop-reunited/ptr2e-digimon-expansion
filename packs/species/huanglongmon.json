@@ -843,9 +843,53 @@
       ],
       "prerequisites": [
         {
-          "gte": [
-            "{actor|level}",
-            90
+          "or":[
+            {
+              "and":[
+                "item:equipment:azulongmon-dna",
+                "item:equipment:baihumon-dna",
+                "item:equipment:ebonwumon-dna",
+                "item:equipment:zhuqiaomon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:azulongmon",
+                "item:equipment:baihumon-dna",
+                "item:equipment:ebonwumon-dna",
+                "item:equipment:zhuqiaomon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:azulongmon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:baihumon",
+                "item:equipment:ebonwumon-dna",
+                "item:equipment:zhuqiaomon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:azulongmon-dna",
+                "item:equipment:baihumon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:ebonwumon",
+                "item:equipment:zhuqiaomon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:azulongmon-dna",
+                "item:equipment:baihumon-dna",
+                "item:equipment:ebonwumon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:zhuqiaomon"
+              ]
+            },
+            {
+              "gte": [
+                "{actor|level}",
+                105
+              ]
+            }
           ]
         }
       ]

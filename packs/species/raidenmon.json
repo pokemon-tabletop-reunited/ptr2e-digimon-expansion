@@ -840,9 +840,38 @@
         "raijinmon"
       ],
       "prerequisites": [
-        "item:equipment:fujinmon-dna",
-        "item:equipment:raijinmon-dna",
-        "item:equipment:suijinmon-dna"
+        {
+          "or":[
+            {
+              "and":[
+                "item:equipment:fujinmon-dna",
+                "item:equipment:raijinmon-dna",
+                "item:equipment:suijinmon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:fujinmon",
+                "item:equipment:raijinmon-dna",
+                "item:equipment:suijinmon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:fujinmon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:raijinmon",
+                "item:equipment:suijinmon-dna"
+              ]
+            },
+            {
+              "and":[
+                "item:equipment:fujinmon-dna",
+                "item:equipment:raijinmon-dna",
+                "item:ptr2e-digimon-expansion.digimonSpecies:suijinmon"
+              ]
+            }
+          ]
+        }
       ]
     }
   },

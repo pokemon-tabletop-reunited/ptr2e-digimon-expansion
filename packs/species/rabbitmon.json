@@ -883,7 +883,17 @@
         "antylamon"
       ],
       "prerequisites": [
-        "item:equipment:digi-egg-of-friendship"
+        {
+          "or":[
+            "item:equipment:digi-egg-of-friendship",
+            {
+              "gte": [
+                "{actor|level}",
+                40
+              ]
+            }
+          ]
+        }
       ]
     }
   },
