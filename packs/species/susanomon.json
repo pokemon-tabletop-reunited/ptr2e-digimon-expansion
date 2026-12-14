@@ -842,20 +842,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:kaiser-greymon-dna",
                 "item:equipment:magna-garurumon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:kaiser-greymon-dna",
-                "item:species:magna-garurumon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:magna-garurumon"
               ]
             },
             {
-              "or":[
-                "item:species:kaiser-greymon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:kaiser-greymon",
                 "item:equipment:magna-garurumon-dna"
               ]
             }

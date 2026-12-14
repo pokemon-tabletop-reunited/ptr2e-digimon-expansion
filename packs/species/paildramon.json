@@ -881,20 +881,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:ex-veemon-dna",
                 "item:equipment:stingmon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:ex-veemon-dna",
-                "item:species:stingmon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:stingmon"
               ]
             },
             {
-              "or":[
-                "item:species:ex-veemon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:ex-veemon",
                 "item:equipment:stingmon-dna"
               ]
             }
@@ -903,7 +903,7 @@
         {
           "gte": [
             "{actor|level}",
-            35
+            40
           ]
         }
       ]

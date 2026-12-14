@@ -831,20 +831,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:dalphomon-dna",
                 "item:equipment:metatromon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:dalphomon-dna",
-                "item:species:metatromon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:metatromon"
               ]
             },
             {
-              "or":[
-                "item:species:dalphomon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:dalphomon",
                 "item:equipment:metatromon-dna"
               ]
             }

@@ -833,20 +833,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:bancho-leomon-dna",
                 "item:equipment:darkdramon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:bancho-leomon-dna",
-                "item:species:darkdramon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:darkdramon"
               ]
             },
             {
-              "or":[
-                "item:species:bancho-leomon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:bancho-leomon",
                 "item:equipment:darkdramon-dna"
               ]
             }

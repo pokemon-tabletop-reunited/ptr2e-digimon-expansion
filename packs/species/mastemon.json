@@ -841,20 +841,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:angewomon-dna",
                 "item:equipment:lady-devimon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:angewomon-dna",
-                "item:species:lady-devimon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:lady-devimon"
               ]
             },
             {
-              "or":[
-                "item:species:angewomon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:angewomon",
                 "item:equipment:lady-devimon-dna"
               ]
             }

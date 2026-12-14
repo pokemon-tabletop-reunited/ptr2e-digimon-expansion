@@ -846,20 +846,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:bryweludramon-dna",
                 "item:equipment:durandamon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:bryweludramon-dna",
-                "item:species:durandamon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:durandamon"
               ]
             },
             {
-              "or":[
-                "item:species:bryweludramon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:bryweludramon",
                 "item:equipment:durandamon-dna"
               ]
             }

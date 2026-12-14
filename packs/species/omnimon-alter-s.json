@@ -836,24 +836,24 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:blitz-greymon-dna",
                 "item:equipment:cres-garurumon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:blitz-greymon-dna",
-                "item:species:cres-garurumon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:cres-garurumon"
               ]
             },
             {
-              "or":[
-                "item:species:blitz-greymon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:blitz-greymon",
                 "item:equipment:cres-garurumon-dna"
               ]
             },
-            "item:species:omnimon-alter-b"
+            "item:ptr2e-digimon-expansion.digimonSpecies:omnimon-alter-b"
           ]
         }
       ]

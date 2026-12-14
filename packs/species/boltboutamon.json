@@ -848,20 +848,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:myotismon-dna",
                 "item:equipment:piedmon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:myotismon-dna",
-                "item:species:piedmon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:piedmon"
               ]
             },
             {
-              "or":[
-                "item:species:myotismon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:myotismon",
                 "item:equipment:piedmon-dna"
               ]
             }

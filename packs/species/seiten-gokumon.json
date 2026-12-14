@@ -854,7 +854,7 @@
             },
             {
               "and":[
-                "item:species:gokumon",
+                "item:ptr2e-digimon-expansion.digimonSpecies:gokumon",
                 "item:equipment:cho-hakkaimon-dna",
                 "item:equipment:sagomon-dna"
               ]
@@ -862,7 +862,7 @@
             {
               "and":[
                 "item:equipment:gokumon-dna",
-                "item:species:cho-hakkaimon",
+                "item:ptr2e-digimon-expansion.digimonSpecies:cho-hakkaimon",
                 "item:equipment:sagomon-dna"
               ]
             },
@@ -870,7 +870,7 @@
               "and":[
                 "item:equipment:gokumon-dna",
                 "item:equipment:cho-hakkaimon-dna",
-                "item:species:sagomon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:sagomon"
               ]
             }
           ]

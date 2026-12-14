@@ -838,20 +838,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:bancho-leomon-dna",
                 "item:equipment:varodurumon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:bancho-leomon-dna",
-                "item:species:varodurumon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:varodurumon"
               ]
             },
             {
-              "or":[
-                "item:species:bancho-leomon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:bancho-leomon",
                 "item:equipment:varodurumon-dna"
               ]
             }

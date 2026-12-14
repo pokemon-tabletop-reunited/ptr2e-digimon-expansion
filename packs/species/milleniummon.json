@@ -840,20 +840,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:machinedramon-dna",
                 "item:equipment:kimeramon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:machinedramon-dna",
-                "item:species:kimeramon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:kimeramon"
               ]
             },
             {
-              "or":[
-                "item:species:machinedramon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:machinedramon",
                 "item:equipment:kimeramon-dna"
               ]
             }

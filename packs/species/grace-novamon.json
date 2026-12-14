@@ -842,20 +842,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:apollomon-dna",
                 "item:equipment:dianamon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:apollomon-dna",
-                "item:species:dianamon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:dianamon"
               ]
             },
             {
-              "or":[
-                "item:species:apollomon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:apollomon",
                 "item:equipment:dianamon-dna"
               ]
             }

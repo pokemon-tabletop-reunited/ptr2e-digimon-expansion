@@ -879,20 +879,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:angemon-dna",
                 "item:equipment:ankylomon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:angemon-dna",
-                "item:species:ankylomon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:ankylomon"
               ]
             },
             {
-              "or":[
-                "item:species:angemon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:angemon",
                 "item:equipment:ankylomon-dna"
               ]
             }
@@ -901,7 +901,7 @@
         {
           "gte": [
             "{actor|level}",
-            35
+            40
           ]
         }
       ]

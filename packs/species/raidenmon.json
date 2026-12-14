@@ -851,7 +851,7 @@
             },
             {
               "and":[
-                "item:species:fujinmon",
+                "item:ptr2e-digimon-expansion.digimonSpecies:fujinmon",
                 "item:equipment:raijinmon-dna",
                 "item:equipment:suijinmon-dna"
               ]
@@ -859,7 +859,7 @@
             {
               "and":[
                 "item:equipment:fujinmon-dna",
-                "item:species:raijinmon",
+                "item:ptr2e-digimon-expansion.digimonSpecies:raijinmon",
                 "item:equipment:suijinmon-dna"
               ]
             },
@@ -867,7 +867,7 @@
               "and":[
                 "item:equipment:fujinmon-dna",
                 "item:equipment:raijinmon-dna",
-                "item:species:suijinmon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:suijinmon"
               ]
             }
           ]

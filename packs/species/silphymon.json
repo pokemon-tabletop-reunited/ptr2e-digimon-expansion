@@ -874,20 +874,20 @@
         {
           "or":[
             {
-              "or":[
+              "and":[
                 "item:equipment:aquilamon-dna",
                 "item:equipment:gatomon-dna"
               ]
             },
             {
-              "or":[
+              "and":[
                 "item:equipment:aquilamon-dna",
-                "item:species:gatomon"
+                "item:ptr2e-digimon-expansion.digimonSpecies:gatomon"
               ]
             },
             {
-              "or":[
-                "item:species:aquilamon",
+              "and":[
+                "item:ptr2e-digimon-expansion.digimonSpecies:aquilamon",
                 "item:equipment:gatomon-dna"
               ]
             }
@@ -896,7 +896,7 @@
         {
           "gte": [
             "{actor|level}",
-            35
+            40
           ]
         }
       ]
