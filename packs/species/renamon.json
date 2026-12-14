@@ -877,7 +877,12 @@
       "toho-braves"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "field",
+      "woodland",
+      "grassland",
+      "desert"
+    ],
     "slug": "renamon",
     "node": {
       "x": 29,
@@ -963,7 +968,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1780666293181,

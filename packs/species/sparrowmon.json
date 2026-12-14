@@ -858,7 +858,10 @@
     },
     "eggGroups": [],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city",
+      "industrial"
+    ],
     "node": {
       "x": null,
       "y": null,
@@ -885,6 +888,5 @@
   },
   "_id": "UHqqrrX1VthZNysM",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5603.png",
-  "effects": [],
-  "flags": {}
+  "effects": []
 }
