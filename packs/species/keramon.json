@@ -869,7 +869,10 @@
       "nightmare-soldiers"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "ruin",
+      "industrial"
+    ],
     "slug": "keramon",
     "node": {
       "x": 33,
@@ -957,7 +960,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767136487518,

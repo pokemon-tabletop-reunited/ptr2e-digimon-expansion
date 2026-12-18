@@ -845,7 +845,11 @@
       "nature-spirits"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "field",
+      "woodland",
+      "swamp"
+    ],
     "node": {
       "x": 28,
       "y": 79,
@@ -863,7 +867,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "morphomon"
   },
   "_id": "JtXCwCJTvCauCZi4",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5614.png",
@@ -923,7 +928,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092062784,
@@ -934,6 +939,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
