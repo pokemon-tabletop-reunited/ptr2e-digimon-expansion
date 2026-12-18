@@ -889,7 +889,6 @@
         "changes": [
           {
             "type": "grant-item",
-            "key": "",
             "value": "Compendium.ptr2e-digimon-expansion.digimon-moves.Item.74daYrIWIEg6kwDJ",
             "predicate": [
               "item:ptr2e-digimon-expansion.digimonSpecies:rapidmon"
@@ -901,12 +900,34 @@
               "granter": "cascade"
             },
             "reevaluateOnUpdate": true,
+            "phase": "initial",
+            "key": "",
+            "method": 2,
             "ignored": false,
             "inMemoryOnly": false,
             "track": false,
-            "replaceSelf": false,
+            "replaceSelf": false
+          },
+          {
+            "type": "grant-item",
+            "value": "Compendium.ptr2e-digimon-expansion.digimon-moves.Item.zryohNTLMIHIILlm",
+            "predicate": [
+              "item:ptr2e-digimon-expansion.digimonSpecies:rapidmon"
+            ],
+            "allowDuplicate": false,
+            "alterations": [],
+            "onDeleteActions": {
+              "grantee": "detach",
+              "granter": "cascade"
+            },
+            "reevaluateOnUpdate": true,
+            "phase": "initial",
+            "key": "",
             "method": 2,
-            "phase": "initial"
+            "ignored": false,
+            "inMemoryOnly": false,
+            "track": false,
+            "replaceSelf": false
           }
         ],
         "slug": null,
@@ -939,11 +960,11 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
-        "systemVersion": "1.5.0.beta",
+        "systemVersion": "1.7.6.beta",
         "createdTime": 1773362191128,
-        "modifiedTime": 1780651924484,
+        "modifiedTime": 1796833164694,
         "lastModifiedBy": "VGuCUKsxs9UY3xDR"
       },
       "start": null,

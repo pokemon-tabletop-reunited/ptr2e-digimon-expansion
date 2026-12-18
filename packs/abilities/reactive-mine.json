@@ -1,0 +1,48 @@
+{
+  "folder": null,
+  "name": "Reactive Mine",
+  "type": "ability",
+  "system": {
+    "_migration": {
+      "version": 0.113,
+      "previous": null
+    },
+    "slug": null,
+    "publication": {
+      "source": "Digidex",
+      "authors": [
+        "Phayze"
+      ],
+      "notes": ""
+    },
+    "traits": [
+      "digimon",
+      "innate"
+    ],
+    "actions": [],
+    "description": "<p>Connection: @UUID[Compendium.ptr2e.core-moves.Item.91GiwIW0SyPOsG2f]{Explosion}</p><p>Trigger: The user is hit by a @Trait[contact] move.<br></p><p>Effect: The user may use an @Trait[explode] move as a free action.</p><p>Passive: In addition to [Contact] attacks, the user may use non-[Contact] [Explode] moves when making an attack of opportunity</p>",
+    "container": null,
+    "free": false,
+    "slot": null
+  },
+  "_id": "cWkZ7bSJaT7Eryyr",
+  "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5986.png",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "EClo9kX7QWK7e63b": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "ptr2e",
+    "systemVersion": "1.7.6.beta",
+    "createdTime": 1796389359566,
+    "modifiedTime": 1796389360241,
+    "lastModifiedBy": "EClo9kX7QWK7e63b",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 200000
+}

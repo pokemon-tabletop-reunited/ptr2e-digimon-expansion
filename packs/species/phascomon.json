@@ -841,7 +841,10 @@
       "witchelny"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "forest",
+      "woodland"
+    ],
     "node": {
       "x": 29,
       "y": 56,
@@ -862,7 +865,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "phascomon"
   },
   "_id": "IhlLN0nq92qZsacQ",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5626.png",
@@ -922,7 +926,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092066072,
@@ -933,6 +937,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
