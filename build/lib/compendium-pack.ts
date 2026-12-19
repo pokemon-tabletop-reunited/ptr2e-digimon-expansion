@@ -7,12 +7,17 @@ import coreIconsJSON from "../core-icons.json" with { type: "json" };
 
 type ActorSourcePTR2e = Actor["_source"];
 type ItemSourcePTR2e = Item["_source"];
+type ActiveEffectSourcePTR2e = ActiveEffect["_source"];
 
 interface PackMetadata {
   system: string;
   name: string;
   path: string;
-  type: CompendiumDocumentType;
+  type: CompendiumDocumentType | "ActiveEffect";
+}
+
+function isActiveEffectSource(docSource: PackEntry): docSource is ActiveEffectSourcePTR2e {
+  return "duration" in docSource && "disabled" in docSource && "transfer" in docSource && "origin" in docSource;
 }
 
 function isActorSource(docSource: PackEntry): docSource is ActorSourcePTR2e {
@@ -27,6 +32,7 @@ function isItemSource(docSource: PackEntry): docSource is ItemSourcePTR2e {
     "type" in docSource &&
     isObject(docSource.system) &&
     !("text" in docSource) && // JournalEntryPage
+    !isActiveEffectSource(docSource) &&
     !isActorSource(docSource)
   );
 }
@@ -41,14 +47,14 @@ class CompendiumPack {
   packId: string;
   packDir: string;
   saveDir: string;
-  documentType: CompendiumDocumentType;
+  documentType: CompendiumDocumentType | "ActiveEffect";
   packageId: string = "ptr2e-digimon-expansion";
   data: PackEntry[];
   folders: DBFolder[];
 
   static outDir = path.resolve(process.cwd(), "dist/packs");
   static #namesToIds: {
-    [K in Extract<CompendiumDocumentType, "Actor" | "Item" | "JournalEntry" | "Macro" | "RollTable">]: Map<
+    [K in Extract<CompendiumDocumentType, "Actor" | "Item" | "JournalEntry" | "Macro" | "RollTable"> | "ActiveEffect"]: Map<
       string,
       Map<string, string>
     >;
@@ -58,9 +64,10 @@ class CompendiumPack {
       JournalEntry: new Map(),
       Macro: new Map(),
       RollTable: new Map(),
+      ActiveEffect: new Map(),
     };
   static #idsToEntry: {
-    [K in Extract<CompendiumDocumentType, "Actor" | "Item" | "JournalEntry" | "Macro" | "RollTable">]: Map<
+    [K in Extract<CompendiumDocumentType, "Actor" | "Item" | "JournalEntry" | "Macro" | "RollTable"> | "ActiveEffect"]: Map<
       string,
       Map<string, PackEntry>
     >;
@@ -70,16 +77,17 @@ class CompendiumPack {
       JournalEntry: new Map(),
       Macro: new Map(),
       RollTable: new Map(),
+      ActiveEffect: new Map(),
     };
 
   static #packsMetadata = JSON.parse(fs.readFileSync("static/module.json", "utf-8")).packs as PackMetadata[];
 
   static LINK_PATTERNS = {
-    world: /@(?:Item|JournalEntry|Actor)\[[^\]]+\]|@Compendium\[world\.[^\]]{16}\]|@UUID\[(?:Item|JournalEntry|Actor)/g,
+    world: /@(?:ActiveEffect|Item|JournalEntry|Actor)\[[^\]]+\]|@Compendium\[world\.[^\]]{16}\]|@UUID\[(?:ActiveEffect|Item|JournalEntry|Actor)/g,
     compendium:
-      /@Compendium\[ptr2e\.(?<packName>[^.]+)\.(?<docType>Actor|JournalEntry|Item|Macro|RollTable)\.(?<docName>[^\]]+)\]\{?/g,
-    uuid: /@UUID\[Compendium\.ptr2e\.(?<packName>[^.]+)\.(?<docType>Actor|JournalEntry|Item|Macro|RollTable)\.(?<docName>[^\]]+)\]\{?/g,
-    uuidLink: /"Compendium\.ptr2e\.(?<packName>[^.]+)\.(?<docType>Actor|JournalEntry|Item|Macro|RollTable)\.(?<docName>[^"]+)"/gm,
+      /@Compendium\[ptr2e\.(?<packName>[^.]+)\.(?<docType>ActiveEffect|Actor|JournalEntry|Item|Macro|RollTable)\.(?<docName>[^\]]+)\]\{?/g,
+    uuid: /@UUID\[Compendium\.ptr2e\.(?<packName>[^.]+)\.(?<docType>ActiveEffect|Actor|JournalEntry|Item|Macro|RollTable)\.(?<docName>[^\]]+)\]\{?/g,
+    uuidLink: /"Compendium\.ptr2e\.(?<packName>[^.]+)\.(?<docType>ActiveEffect|Actor|JournalEntry|Item|Macro|RollTable)\.(?<docName>[^"]+)"/gm,
   };
 
   static async addCorePackData() {
@@ -89,14 +97,15 @@ class CompendiumPack {
     for (const pack in coreData) {
       if (["core-traits", "core-tables"].includes(pack)) continue;
 
-      CompendiumPack.#namesToIds["Item"]?.set(pack, new Map());
-      const packMap = CompendiumPack.#namesToIds["Item"]?.get(pack);
+      const documentType = pack === "core-effects-new" ? "ActiveEffect" : "Item";
+      CompendiumPack.#namesToIds[documentType]?.set(pack, new Map());
+      const packMap = CompendiumPack.#namesToIds[documentType]?.get(pack);
       if (!packMap) {
         throw PackError(`Compendium ${pack} was not found.`);
       }
 
-      CompendiumPack.#idsToEntry["Item"]?.set(pack, new Map());
-      const packEntryMap = CompendiumPack.#idsToEntry["Item"]?.get(pack);
+      CompendiumPack.#idsToEntry[documentType]?.set(pack, new Map());
+      const packEntryMap = CompendiumPack.#idsToEntry[documentType]?.get(pack);
       if (!packEntryMap) {
         throw PackError(`Compendium ${pack} was not found.`);
       }
@@ -560,5 +569,5 @@ class CompendiumPack {
   }
 }
 
-export { CompendiumPack, isActorSource, isItemSource, PackError };
-export type { PackMetadata, ItemSourcePTR2e };
+export { CompendiumPack, isActiveEffectSource, isActorSource, isItemSource, PackError };
+export type { PackMetadata, ActiveEffectSourcePTR2e, ItemSourcePTR2e };
