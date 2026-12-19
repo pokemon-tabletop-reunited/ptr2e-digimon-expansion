@@ -821,13 +821,16 @@
       "levelUp": [],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "dragons-roar",
+      "metal-empire"
+    ],
     "genderRatio": -1,
     "habitats": [],
     "slug": "black-war-greymon",
     "node": {
-      "x": 157,
-      "y": 11,
+      "x": 158,
+      "y": 36,
       "connected": [
         "metal-greymon-blue",
         "flaremon",
@@ -847,31 +850,16 @@
   "effects": [
     {
       "name": "Signature Moves",
-      "type": "form",
-      "_id": "6kseP2WYZb6E2ZRg",
-      "img": "systems/ptr2e/img/icons/effect_icon.webp",
+      "type": "passive",
+      "_id": "6Q07DESeBROyelvX",
+      "img": "icons/svg/aura.svg",
       "system": {
         "changes": [
           {
-            "type": "roll-option",
-            "key": "manual-forme-toggle",
-            "value": "forme:signature-moves:active",
-            "domain": "all",
-            "toggleable": true,
-            "label": "Toggle: Signature Moves Forme",
-            "mode": 2,
-            "predicate": [],
-            "ignored": false,
-            "suboptions": [],
-            "state": false
-          },
-          {
             "type": "grant-item",
-            "key": "",
             "value": "Compendium.ptr2e-digimon-expansion.digimon-moves.Item.hfQUOT9qtYOvbGPB",
             "predicate": [
-              "item:ptr2e-digimon-expansion.digimonSpecies:black-war-greymon",
-              "forme:signature-moves:active"
+              "item:ptr2e-digimon-expansion.digimonSpecies:black-war-greymon"
             ],
             "allowDuplicate": false,
             "alterations": [],
@@ -880,7 +868,9 @@
               "granter": "cascade"
             },
             "reevaluateOnUpdate": true,
-            "mode": 2,
+            "phase": "initial",
+            "key": "",
+            "method": 2,
             "ignored": false,
             "inMemoryOnly": false,
             "track": false,
@@ -888,11 +878,9 @@
           },
           {
             "type": "grant-item",
-            "key": "",
             "value": "Compendium.ptr2e-digimon-expansion.digimon-moves.Item.umkDeJkaVHweJssZ",
             "predicate": [
-              "item:ptr2e-digimon-expansion.digimonSpecies:black-war-greymon",
-              "forme:signature-moves:active"
+              "item:ptr2e-digimon-expansion.digimonSpecies:black-war-greymon"
             ],
             "allowDuplicate": false,
             "alterations": [],
@@ -901,7 +889,9 @@
               "granter": "cascade"
             },
             "reevaluateOnUpdate": true,
-            "mode": 2,
+            "phase": "initial",
+            "key": "",
+            "method": 2,
             "ignored": false,
             "inMemoryOnly": false,
             "track": false,
@@ -914,32 +904,35 @@
         "removeOnRecall": false,
         "removeAfterAttacking": false,
         "removeAfterAttacked": false,
-        "stacks": 0,
-        "trigger": "manual",
-        "conditions": []
+        "stacks": 0
       },
       "disabled": false,
+      "start": null,
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "description": "",
       "origin": null,
       "tint": "#ffffff",
       "transfer": true,
       "statuses": [],
+      "showIcon": 1,
+      "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "ptr2e",
+        "systemVersion": "1.7.6.beta",
+        "createdTime": 1796913401988,
+        "modifiedTime": 1796913428551,
+        "lastModifiedBy": "VGuCUKsxs9UY3xDR",
         "compendiumSource": null,
         "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.351",
-        "systemId": "ptr2e",
-        "systemVersion": "1.5.0.beta",
-        "createdTime": 1772423701337,
-        "modifiedTime": 1772423774946,
-        "lastModifiedBy": "Bk6N5iKyebvEVXhL"
+        "exportSource": null
       }
     }
   ],

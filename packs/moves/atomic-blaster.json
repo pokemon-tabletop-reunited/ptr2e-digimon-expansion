@@ -19,7 +19,7 @@
         "name": "Atomic Blaster",
         "slug": "atomic-blaster-resolution",
         "type": "attack",
-        "img": "systems/ptr2e/img/svg/nuclear_icon.svg",
+        "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5317.png",
         "traits": [
           "digimon",
           "flinch-70"
@@ -40,13 +40,14 @@
           "unit": "m"
         },
         "power": 250,
-        "accuracy": 100
+        "accuracy": 100,
+        "free": true
       }
     ],
     "grade": "S",
     "slug": "atomic-blaster"
   },
-  "img": "systems/ptr2e/img/svg/nuclear_icon.svg",
+  "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5317.png",
   "effects": [],
   "_id": "JnlUTkhgjVjVFwBC"
 }

@@ -1,0 +1,55 @@
+{
+  "name": "Thunderstorm Summon",
+  "type": "summon",
+  "system": {
+    "_migration": {
+      "version": 0.113,
+      "previous": null
+    },
+    "publication": {
+      "source": "",
+      "authors": [],
+      "notes": ""
+    },
+    "slug": "thunderstorm-summon",
+    "traits": [
+      "digimon",
+      "summon"
+    ],
+    "actions": [
+      {
+        "name": "Thunderstorm (Summon)",
+        "slug": "thunderstorm",
+        "traits": [
+          "digimon",
+          "summon"
+        ],
+        "type": "summon",
+        "img": "icons/svg/lightning.svg",
+        "cost": {
+          "activation": "simple"
+        },
+        "range": {
+          "target": "creature",
+          "distance": 10,
+          "unit": "m"
+        },
+        "types": [
+          "electric"
+        ],
+        "category": "special",
+        "predicate": [],
+        "targetType": "enemy",
+        "damageType": "power",
+        "attackStat": "owner",
+        "power": 90,
+        "accuracy": 100
+      }
+    ],
+    "baseAV": 100,
+    "duration": 4
+  },
+  "_id": "cvHaHU4N389ybIYA",
+  "img": "icons/svg/lightning.svg",
+  "effects": []
+}

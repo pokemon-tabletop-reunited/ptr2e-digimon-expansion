@@ -853,19 +853,27 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nightmare-soldiers"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "field",
+      "cave",
+      "woodland"
+    ],
     "node": {
       "x": 33,
       "y": 186,
       "connected": [
-        "bowmon",
-        "demi-meramon",
         "apemon",
         "bakemon",
+        "bowmon",
+        "demi-meramon",
+        "filmon",
         "tyrannomon",
-        "loogarmon"
+        "loogarmon",
+        "snatchmon"
       ],
       "prerequisites": [
         {
@@ -957,7 +965,7 @@
         }
       },
       "_stats": {
-        "coreVersion": "14.359",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.2.beta",
         "createdTime": 1775141243459,
@@ -971,6 +979,5 @@
       "showIcon": 1,
       "folder": null
     }
-  ],
-  "flags": {}
+  ]
 }

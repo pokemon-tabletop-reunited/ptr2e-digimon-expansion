@@ -1,58 +1,36 @@
 {
-  "name": "Lullaby Bubble",
-  "type": "move",
-  "system": {
-    "_migration": {
-      "version": 0.111,
-      "previous": null
-    },
-    "publication": {
-      "source": "Digidex",
-      "authors": [
-        "Fox"
-      ],
-      "notes": ""
-    },
-    "traits": [],
-    "actions": [
-      {
-        "name": "Lullaby Bubble",
-        "slug": "lullaby-bubble",
-        "type": "attack",
-        "img": "systems/ptr2e/img/svg/water_icon.svg",
-        "traits": [
-          "missile",
-          "digimon"
-        ],
-        "range": {
-          "target": "creature",
-          "distance": 5,
-          "unit": "m"
-        },
-        "cost": {
-          "activation": "complex",
-          "powerPoints": 1
-        },
-        "types": [
-          "water"
-        ],
-        "category": "special",
-        "power": 55,
-        "accuracy": 100,
-        "predicate": [],
-        "description": "<p>This bubble attack has a 10% chance to inflict @Affliction[drowsy] 5.</p>"
-      }
-    ],
-    "grade": "D",
-    "slug": "lullaby-bubble"
-  },
-  "img": "systems/ptr2e/img/svg/water_icon.svg",
+  "_id": "yKlIFF24eFoYLwav",
   "effects": [
     {
-      "name": "Lullaby Bubble",
-      "type": "passive",
       "_id": "owRqkl2iCH2Ef42U",
+      "_stats": {
+        "compendiumSource": null,
+        "coreVersion": "14.369",
+        "createdTime": 1777546796284,
+        "duplicateSource": null,
+        "exportSource": null,
+        "lastModifiedBy": "VGuCUKsxs9UY3xDR",
+        "modifiedTime": 1796291817078,
+        "systemId": "ptr2e",
+        "systemVersion": "1.7.6.beta"
+      },
+      "description": "",
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "flags": {},
+      "folder": null,
       "img": "systems/ptr2e/img/icons/effect_icon.webp",
+      "name": "Lullaby Bubble",
+      "origin": null,
+      "showIcon": 1,
+      "sort": 0,
+      "start": null,
+      "statuses": [],
       "system": {
         "changes": [
           {
@@ -60,7 +38,7 @@
             "key": "lullaby-bubble-attack",
             "value": "Compendium.ptr2e.core-effects-new.ActiveEffect.drowsycondition0",
             "predicate": [],
-            "chance": 10,
+            "chance": 35,
             "affects": "target",
             "dontMerge": false,
             "priority": null,
@@ -79,35 +57,58 @@
         "removeAfterAttacking": false,
         "removeAfterAttacked": false
       },
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "description": "",
-      "origin": null,
       "tint": "#ffffff",
       "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "14.360",
-        "systemId": "ptr2e",
-        "systemVersion": "1.7.4.beta",
-        "createdTime": 1777546796284,
-        "modifiedTime": 1777546796284,
-        "lastModifiedBy": "VGuCUKsxs9UY3xDR",
-        "exportSource": null
-      },
-      "start": null,
-      "showIcon": 1,
-      "folder": null
+      "type": "passive"
     }
   ],
-  "_id": "yKlIFF24eFoYLwav"
+  "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5066.png",
+  "name": "Lullaby Bubble",
+  "system": {
+    "_migration": {
+      "version": 0.111,
+      "previous": null
+    },
+    "publication": {
+      "source": "Digidex",
+      "authors": [
+        "Fox"
+      ],
+      "notes": ""
+    },
+    "traits": [],
+    "actions": [
+      {
+        "name": "Lullaby Bubble",
+        "slug": "lullaby-bubble",
+        "type": "attack",
+        "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5066.png",
+        "traits": [
+          "missile",
+          "digimon"
+        ],
+        "range": {
+          "target": "creature",
+          "distance": 5,
+          "unit": "m"
+        },
+        "cost": {
+          "activation": "complex",
+          "powerPoints": 2
+        },
+        "types": [
+          "water"
+        ],
+        "category": "special",
+        "power": 55,
+        "accuracy": 100,
+        "predicate": [],
+        "description": "<p>This bubble attack has a 35% chance to inflict @Affliction[drowsy 5].</p>",
+        "free": true
+      }
+    ],
+    "grade": "D",
+    "slug": "lullaby-bubble"
+  },
+  "type": "move"
 }

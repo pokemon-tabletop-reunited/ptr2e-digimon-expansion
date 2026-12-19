@@ -1,0 +1,53 @@
+{
+  "name": "Trichobezoar",
+  "type": "move",
+  "system": {
+    "_migration": {
+      "version": 0.113,
+      "previous": null
+    },
+    "slug": "trichobezoar",
+    "publication": {
+      "source": "Digidex",
+      "authors": [
+        "Fox"
+      ],
+      "notes": ""
+    },
+    "traits": [],
+    "actions": [
+      {
+        "name": "Trichobezoar",
+        "slug": "trichobezoar",
+        "type": "attack",
+        "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5497.png",
+        "traits": [
+          "digimon",
+          "missile",
+          "pierce"
+        ],
+        "cost": {
+          "activation": "simple"
+        },
+        "types": [
+          "poison"
+        ],
+        "category": "physical",
+        "free": true,
+        "predicate": [],
+        "description": "<p>Effect: This hairball attack applies @Affliction[unlucky].</p>",
+        "range": {
+          "target": "creature",
+          "distance": 10,
+          "unit": "m"
+        },
+        "power": 90,
+        "accuracy": 100
+      }
+    ],
+    "grade": "B"
+  },
+  "_id": "usA9pQlOfeprLv9R",
+  "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5497.png",
+  "effects": []
+}
