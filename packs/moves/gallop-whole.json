@@ -1,0 +1,184 @@
+{
+  "folder": null,
+  "name": "Gallop Whole",
+  "type": "move",
+  "system": {
+    "_migration": {
+      "version": 0.113,
+      "previous": null
+    },
+    "slug": null,
+    "publication": {
+      "source": "",
+      "authors": [],
+      "notes": ""
+    },
+    "traits": [],
+    "actions": [
+      {
+        "name": "Gallop Whole (Resolution)",
+        "slug": "gallop-whole",
+        "type": "attack",
+        "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/6026.png",
+        "traits": [
+          "digimon",
+          "contact",
+          "set-up",
+          "sky"
+        ],
+        "cost": {
+          "activation": "complex",
+          "powerPoints": 5,
+          "trigger": "",
+          "delay": null,
+          "priority": null
+        },
+        "variant": null,
+        "ephemeralVariant": false,
+        "summon": null,
+        "types": [
+          "fighting"
+        ],
+        "category": "physical",
+        "contestType": "",
+        "contestEffect": "",
+        "free": true,
+        "slot": null,
+        "defaultVariant": null,
+        "flingItemId": "",
+        "offensiveStat": null,
+        "defensiveStat": null,
+        "predicate": [],
+        "description": "<p>Effect: The user moves and attacks a target within 20 meters of its current locations, ignoring terrain as if the user had @Trait[phasing] and inflicts @Affliction[grounded 5] and the creature is pushed out of the zone as though by the appropriate @Trait[push-x] effect.</p><p>Note: Given the nature of this attack, it is not compatible with the @UUID[Compendium.ptr2e.core-abilities.chYPNMfgv36IywNz]{Cavalry Charge} ability.</p>",
+        "range": {
+          "target": "creature",
+          "distance": 1,
+          "unit": "m"
+        },
+        "power": 115,
+        "accuracy": 95
+      },
+      {
+        "name": "Gallop Whole (Set-Up)",
+        "slug": "gallop-whole-set-up",
+        "description": "<p>Effect: The user gains +2 CRIT stages for 5 activations then leaves the field(leave the token on the canvas and treat it as untargetable).</p>",
+        "traits": [],
+        "type": "generic",
+        "img": "systems/ptr2e/img/svg/untyped_icon.svg",
+        "cost": {
+          "activation": "complex",
+          "powerPoints": 2,
+          "trigger": "",
+          "delay": null,
+          "priority": null
+        },
+        "variant": null,
+        "ephemeralVariant": false,
+        "summon": null,
+        "range": {
+          "target": "creature",
+          "distance": 10,
+          "unit": "m"
+        }
+      }
+    ],
+    "description": "",
+    "container": null,
+    "grade": "E",
+    "regionUuid": null
+  },
+  "_id": "EZBYguTB4SuUzicm",
+  "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/6026.png",
+  "effects": [
+    {
+      "name": "Gallop Whole",
+      "type": "passive",
+      "_id": "DRUTVsE3ZP6Gfrel",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "type": "roll-effect",
+            "value": "Compendium.ptr2e.core-effects-new.ActiveEffect.rvtuxXa3K37260Rb",
+            "phase": "initial",
+            "predicate": [],
+            "key": "gallop-whole-set-up-generic",
+            "chance": 100,
+            "isFixedChance": true,
+            "affects": "self",
+            "alterations": [],
+            "dontMerge": false,
+            "method": 2,
+            "ignored": false
+          },
+          {
+            "type": "roll-effect",
+            "value": "Compendium.ptr2e.core-effects-new.ActiveEffect.groundedconditio",
+            "phase": "initial",
+            "predicate": [],
+            "key": "gallop-whole-attack",
+            "chance": 100,
+            "isFixedChance": true,
+            "affects": "target",
+            "alterations": [],
+            "dontMerge": false,
+            "method": 2,
+            "ignored": false
+          }
+        ],
+        "slug": null,
+        "traits": [],
+        "removeAfterCombat": true,
+        "removeOnRecall": false,
+        "removeAfterAttacking": false,
+        "removeAfterAttacked": false,
+        "stacks": 0
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "ptr2e",
+        "systemVersion": "1.7.9",
+        "createdTime": 1797711228072,
+        "modifiedTime": 1797711228072,
+        "lastModifiedBy": "EClo9kX7QWK7e63b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0,
+    "EClo9kX7QWK7e63b": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "ptr2e",
+    "systemVersion": "1.7.9",
+    "createdTime": 1797711228072,
+    "modifiedTime": 1797711228072,
+    "lastModifiedBy": "EClo9kX7QWK7e63b",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0
+}
