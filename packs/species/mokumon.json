@@ -806,7 +806,8 @@
     },
     "eggGroups": [
       "nightmare-soldiers",
-      "witchelny"
+      "witchelny",
+      "celestial-walker"
     ],
     "genderRatio": -1,
     "habitats": [],
@@ -820,10 +821,10 @@
         "yarmon"
       ],
       "prerequisites": []
-    }
+    },
+    "slug": "mokumon"
   },
   "_id": "vlTgrUac1jzYR3Lv",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5550.png",
-  "effects": [],
-  "flags": {}
+  "effects": []
 }

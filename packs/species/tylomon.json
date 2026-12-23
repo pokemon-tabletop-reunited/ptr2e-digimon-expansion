@@ -824,11 +824,6 @@
     "moves": {
       "levelUp": [
         {
-          "name": "wave-crash",
-          "level": 38,
-          "gen": null
-        },
-        {
           "name": "assurance",
           "level": 32,
           "gen": null
@@ -846,6 +841,11 @@
         {
           "name": "cannonball",
           "level": 37,
+          "gen": null
+        },
+        {
+          "name": "wave-crash",
+          "level": 38,
           "gen": null
         },
         {
@@ -872,10 +872,14 @@
       "tutor": []
     },
     "eggGroups": [
-      "deep-savers"
+      "deep-savers",
+      "celestial-walker"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "ocean",
+      "abyss"
+    ],
     "node": {
       "x": 67,
       "y": 97,
