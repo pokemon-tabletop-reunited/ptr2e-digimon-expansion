@@ -842,10 +842,15 @@
     "eggGroups": [
       "nature-spirits",
       "virus-busters",
-      "witchelny"
+      "witchelny",
+      "astral-sentinel"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "jungle",
+      "forest",
+      "city"
+    ],
     "slug": "centarumon",
     "node": {
       "x": 63,
@@ -929,7 +934,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.4.12.beta",
         "createdTime": 1767089637353,
