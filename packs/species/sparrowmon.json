@@ -856,12 +856,19 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits",
+      "metal-empire"
+    ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city",
+      "industrial",
+      "grassland"
+    ],
     "node": {
-      "x": null,
-      "y": null,
+      "x": 31,
+      "y": 34,
       "connected": [
         "mailbirdramon",
         "shortmon",
@@ -885,6 +892,5 @@
   },
   "_id": "UHqqrrX1VthZNysM",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5603.png",
-  "effects": [],
-  "flags": {}
+  "effects": []
 }

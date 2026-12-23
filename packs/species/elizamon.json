@@ -853,7 +853,11 @@
       "jungle-troopers"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city",
+      "jungle",
+      "desert"
+    ],
     "node": {
       "x": 31,
       "y": 147,
@@ -871,7 +875,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "elizamon"
   },
   "_id": "m9tPPLYlhkLo0cMn",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5619.png",
@@ -931,7 +936,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092020956,
@@ -942,6 +947,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
