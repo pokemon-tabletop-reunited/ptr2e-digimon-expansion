@@ -849,10 +849,15 @@
     },
     "eggGroups": [
       "deep-savers",
-      "titans"
+      "titans",
+      "celestial-walker"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "ocean",
+      "abyss",
+      "reef"
+    ],
     "slug": "sharkmon",
     "node": {
       "x": 116,
@@ -935,7 +940,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767408175584,
