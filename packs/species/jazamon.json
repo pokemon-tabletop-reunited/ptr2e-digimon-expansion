@@ -856,7 +856,11 @@
       "metal-empire"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "grassland",
+      "mountain",
+      "city"
+    ],
     "node": {
       "x": 38,
       "y": 214,
@@ -880,7 +884,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "jazamon"
   },
   "_id": "DmSrn2IqCy74SJ8D",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5596.png",
@@ -940,7 +945,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092047910,
@@ -951,6 +956,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
