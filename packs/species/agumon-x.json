@@ -857,7 +857,10 @@
       "nature-spirits"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "volcano",
+      "mountain"
+    ],
     "node": {
       "x": 30,
       "y": 50,
@@ -941,7 +944,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092008478,
@@ -952,6 +955,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
