@@ -850,7 +850,8 @@
       "tutor": []
     },
     "eggGroups": [
-      "nightmare-soldiers"
+      "nightmare-soldiers",
+      "celestial-walker"
     ],
     "genderRatio": -1,
     "habitats": [],
@@ -946,7 +947,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1773350305387,
