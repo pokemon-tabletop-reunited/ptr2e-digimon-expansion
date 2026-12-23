@@ -808,10 +808,13 @@
       "tutor": []
     },
     "eggGroups": [
-      "nightmare-soldiers"
+      "nightmare-soldiers",
+      "astral-sentinel"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city"
+    ],
     "node": {
       "x": 8,
       "y": 29,
@@ -819,10 +822,10 @@
         "viximon"
       ],
       "prerequisites": []
-    }
+    },
+    "slug": "relemon"
   },
   "_id": "BUHOnA7otsontenK",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5559.png",
-  "effects": [],
-  "flags": {}
+  "effects": []
 }
