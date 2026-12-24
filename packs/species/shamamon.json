@@ -14,12 +14,12 @@
       "notes": ""
     },
     "traits": [
-      "digimom",
       "virus",
       "rookie",
       "bipedal",
       "well-built",
-      "titan"
+      "titan",
+      "digimon"
     ],
     "number": 5071,
     "stats": {
@@ -861,7 +861,12 @@
       "titans"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "woodland",
+      "grassland",
+      "cave",
+      "jungle"
+    ],
     "slug": "shamamon",
     "node": {
       "x": 33,
@@ -945,7 +950,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767408256346,

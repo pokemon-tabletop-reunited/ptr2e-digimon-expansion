@@ -19,7 +19,7 @@
         "name": "Petrafire",
         "slug": "petrafire",
         "type": "attack",
-        "img": "systems/ptr2e/img/svg/rock_icon.svg",
+        "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5472.png",
         "traits": [
           "digimon"
         ],
@@ -38,7 +38,8 @@
           "distance": 5,
           "unit": "m"
         },
-        "accuracy": 100
+        "accuracy": 100,
+        "free": true
       }
     ],
     "grade": "B",

@@ -40,7 +40,8 @@
           "unit": "m"
         },
         "power": 250,
-        "accuracy": 100
+        "accuracy": 100,
+        "free": true
       }
     ],
     "grade": "S",

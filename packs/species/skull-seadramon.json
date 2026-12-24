@@ -854,10 +854,16 @@
     "eggGroups": [
       "deep-savers",
       "nightmare-soldiers",
-      "titans"
+      "titans",
+      "celestial-walker"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "ocean",
+      "abyss",
+      "polar",
+      "reef"
+    ],
     "slug": "skull-seadramon",
     "node": {
       "x": 110,
@@ -941,7 +947,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767405851645,

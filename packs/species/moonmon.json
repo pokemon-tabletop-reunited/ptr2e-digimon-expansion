@@ -832,20 +832,23 @@
       "tutor": []
     },
     "eggGroups": [
-      "deep-savers"
+      "deep-savers",
+      "astral-sentinel"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city"
+    ],
     "node": {
-      "x": null,
-      "y": null,
+      "x": 21,
+      "y": 98,
       "connected": [
+        "viximon",
         "yukimi-botamon",
         "bearmon",
         "lopmon",
         "lunamon",
-        "gaagamon",
-        "relemon"
+        "cawcamon"
       ],
       "prerequisites": [
         {
@@ -918,8 +921,8 @@
         "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
-        "createdTime": 1795437766988,
-        "modifiedTime": 1795437798296,
+        "createdTime": 1795779747318,
+        "modifiedTime": 1795779747318,
         "lastModifiedBy": "VGuCUKsxs9UY3xDR",
         "compendiumSource": null,
         "duplicateSource": null,

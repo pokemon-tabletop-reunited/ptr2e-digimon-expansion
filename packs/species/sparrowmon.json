@@ -856,15 +856,19 @@
       ],
       "tutor": []
     },
-    "eggGroups": [],
+    "eggGroups": [
+      "nature-spirits",
+      "metal-empire"
+    ],
     "genderRatio": -1,
     "habitats": [
       "city",
-      "industrial"
+      "industrial",
+      "grassland"
     ],
     "node": {
-      "x": null,
-      "y": null,
+      "x": 31,
+      "y": 34,
       "connected": [
         "mailbirdramon",
         "shortmon",
