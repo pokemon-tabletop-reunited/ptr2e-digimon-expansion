@@ -865,10 +865,14 @@
     "eggGroups": [
       "deep-savers",
       "nature-spirits",
-      "metal-empire"
+      "metal-empire",
+      "celestial-walker"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "industrial",
+      "grassland"
+    ],
     "slug": "elecmon",
     "node": {
       "x": 34,
@@ -955,7 +959,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.4.12.beta",
         "createdTime": 1767095695636,

@@ -824,7 +824,8 @@
       "tutor": []
     },
     "eggGroups": [
-      "nightmare-soldiers"
+      "nightmare-soldiers",
+      "astral-sentinel"
     ],
     "genderRatio": -1,
     "habitats": [],
@@ -842,7 +843,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "dullahamon"
   },
   "_id": "Cykd36Mg0hLIWw4s",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5803.png",
@@ -934,6 +936,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

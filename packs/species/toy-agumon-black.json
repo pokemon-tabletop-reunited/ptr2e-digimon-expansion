@@ -849,7 +849,11 @@
       "metal-empire"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city",
+      "industrial",
+      "ruin"
+    ],
     "node": {
       "x": 33,
       "y": 30,
@@ -871,7 +875,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "toy-agumon-black"
   },
   "_id": "7sKnrhh4mXOjajsj",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5630.png",
@@ -931,7 +936,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092081787,
@@ -942,6 +947,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

@@ -850,7 +850,9 @@
       "witchelny"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "ruin"
+    ],
     "node": {
       "x": 35,
       "y": 26,
@@ -874,7 +876,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "ghostmon"
   },
   "_id": "nFNvkvJChbXixkme",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5593.png",
@@ -934,7 +937,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092041079,
@@ -945,6 +948,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
