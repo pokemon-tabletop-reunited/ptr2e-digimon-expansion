@@ -1,0 +1,219 @@
+{
+  "folder": null,
+  "name": "Thriller",
+  "type": "move",
+  "system": {
+    "_migration": {
+      "version": 0.113,
+      "previous": null
+    },
+    "slug": null,
+    "publication": {
+      "source": "",
+      "authors": [],
+      "notes": ""
+    },
+    "traits": [],
+    "actions": [
+      {
+        "name": "Thriller",
+        "slug": "thriller",
+        "type": "attack",
+        "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/6068.png",
+        "traits": [
+          "digimon",
+          "dance",
+          "interrupt"
+        ],
+        "cost": {
+          "activation": "complex",
+          "powerPoints": 6,
+          "trigger": "",
+          "delay": null,
+          "priority": null
+        },
+        "variant": null,
+        "ephemeralVariant": false,
+        "summon": null,
+        "types": [
+          "ghost"
+        ],
+        "category": "status",
+        "contestType": "",
+        "contestEffect": "",
+        "free": true,
+        "slot": null,
+        "defaultVariant": null,
+        "flingItemId": "",
+        "offensiveStat": null,
+        "defensiveStat": null,
+        "predicate": [],
+        "description": "<p>Effect: On resolution, this attack grants the user @UUID[Compendium.ptr2e.core-effects-new.rMNLqloV5nLmCLrZ]{Omniboost 5} and @UUID[Compendium.ptr2e.core-effects-new.YpB6TjwopoUCflY2]{Alphaboost 5}.</p><p>Special: Allied units on the field may, as an @Trait[interrupt] Action, use this move as if it was on their known moves list. Enemy creatures with the @UUID[Compendium.ptr2e.core-abilities.fIZ3d90QduHLrEPI]{Dancer} ability are forced to trigger it, but gain the @UUID[Compendium.ptr2e-digimon-expansion.digimon-effects.O0vBeDZS5Xx6xNrO]{Monkey Wrench} effect instead of the usual effect. This effect cannot cascade, and may only be triggered by the original use of this move.</p>",
+        "range": {
+          "target": "self",
+          "distance": 10,
+          "unit": "m"
+        },
+        "power": null,
+        "accuracy": 100
+      },
+      {
+        "name": "Thriller (Compelled)",
+        "slug": "thriller-compelled",
+        "type": "attack",
+        "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/6068.png",
+        "traits": [
+          "digimon",
+          "dance",
+          "interrupt"
+        ],
+        "cost": {
+          "activation": "complex",
+          "powerPoints": 6,
+          "trigger": "",
+          "delay": null,
+          "priority": null
+        },
+        "variant": "thriller",
+        "ephemeralVariant": false,
+        "summon": null,
+        "types": [
+          "ghost"
+        ],
+        "category": "status",
+        "contestType": "",
+        "contestEffect": "",
+        "free": true,
+        "slot": null,
+        "defaultVariant": null,
+        "flingItemId": "",
+        "offensiveStat": null,
+        "defensiveStat": null,
+        "predicate": [],
+        "description": "<p>Effect: The Compelled Variant of this move is used to apply @UUID[Compendium.ptr2e-digimon-expansion.digimon-effects.O0vBeDZS5Xx6xNrO]{Monkey Wrench} by compelled dancers.</p>",
+        "range": {
+          "target": "self",
+          "distance": 10,
+          "unit": "m"
+        },
+        "power": null,
+        "accuracy": 100
+      }
+    ],
+    "description": "",
+    "container": null,
+    "grade": "S",
+    "regionUuid": null
+  },
+  "_id": "bAd7rGfYJ5sdM8eJ",
+  "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/6068.png",
+  "effects": [
+    {
+      "name": "Thriller",
+      "type": "passive",
+      "_id": "SX3FUVkSnMdVDt53",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "type": "roll-effect",
+            "value": "Compendium.ptr2e.core-effects-new.ActiveEffect.rMNLqloV5nLmCLrZ",
+            "phase": "initial",
+            "predicate": [],
+            "key": "thriller-attack",
+            "chance": 100,
+            "isFixedChance": false,
+            "affects": "self",
+            "alterations": [],
+            "dontMerge": false,
+            "label": "Omniboost",
+            "method": 2,
+            "ignored": false
+          },
+          {
+            "type": "roll-effect",
+            "value": "Compendium.ptr2e.core-effects-new.ActiveEffect.YpB6TjwopoUCflY2",
+            "phase": "initial",
+            "predicate": [],
+            "key": "thriller-attack",
+            "chance": 100,
+            "isFixedChance": false,
+            "affects": "self",
+            "alterations": [],
+            "dontMerge": false,
+            "label": "Alphaboost",
+            "method": 2,
+            "ignored": false
+          },
+          {
+            "type": "roll-effect",
+            "value": "Compendium.ptr2e-digimon-expansion.digimon-effects-new.ActiveEffect.unCW8zFrmrwZEPjr",
+            "phase": "initial",
+            "predicate": [],
+            "key": "thriller-compelled-attack",
+            "chance": 100,
+            "isFixedChance": false,
+            "affects": "self",
+            "alterations": [],
+            "dontMerge": false,
+            "label": "Monkey Wrench",
+            "method": 2,
+            "ignored": false
+          }
+        ],
+        "slug": null,
+        "traits": [],
+        "removeAfterCombat": true,
+        "removeOnRecall": false,
+        "removeAfterAttacking": false,
+        "removeAfterAttacked": false,
+        "stacks": 0
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "ptr2e",
+        "systemVersion": "1.7.9",
+        "createdTime": 1797600654023,
+        "modifiedTime": 1797600654023,
+        "lastModifiedBy": "VGuCUKsxs9UY3xDR",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "ownership": {
+    "default": 2,
+    "VGuCUKsxs9UY3xDR": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "ptr2e",
+    "systemVersion": "1.7.9",
+    "createdTime": 1797600654023,
+    "modifiedTime": 1797600654023,
+    "lastModifiedBy": "VGuCUKsxs9UY3xDR",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0
+}

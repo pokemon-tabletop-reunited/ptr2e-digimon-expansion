@@ -849,7 +849,10 @@
       "wind-guardians"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "mountain",
+      "jungle"
+    ],
     "node": {
       "x": 29,
       "y": 63,
@@ -868,7 +871,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "pteromon"
   },
   "_id": "l1iAK9NVaF5jYZPz",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5601.png",
@@ -928,7 +932,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092069559,
@@ -939,6 +943,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

@@ -853,7 +853,9 @@
       "angel-army"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city"
+    ],
     "node": {
       "x": 28,
       "y": 66,
@@ -871,7 +873,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "luxmon"
   },
   "_id": "u60BaukimrkDvMB6",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5613.png",
@@ -931,7 +934,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092059749,
@@ -942,6 +945,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

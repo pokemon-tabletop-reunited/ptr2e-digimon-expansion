@@ -848,7 +848,11 @@
       "toho-braves"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city",
+      "woodland",
+      "mountain"
+    ],
     "node": {
       "x": 31,
       "y": 9,
@@ -869,7 +873,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "wankomon"
   },
   "_id": "wo1RmIpqUItg6pL4",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5617.png",
@@ -929,7 +934,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092089978,
@@ -940,6 +945,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

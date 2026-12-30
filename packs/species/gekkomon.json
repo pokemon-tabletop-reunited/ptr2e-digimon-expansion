@@ -18,7 +18,8 @@
       "data",
       "rookie",
       "semi-bipedal",
-      "wallclimber"
+      "wallclimber",
+      "underdog"
     ],
     "number": 5958,
     "stats": {
@@ -880,7 +881,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "gekkomon"
   },
   "_id": "sKrv00tCVfkx6NwV",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5958.png",
@@ -940,7 +942,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092037896,
@@ -951,6 +953,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

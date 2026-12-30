@@ -850,7 +850,10 @@
       "nature-spirits"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "volcano",
+      "city"
+    ],
     "node": {
       "x": 35,
       "y": 125,
@@ -874,7 +877,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "gumdramon"
   },
   "_id": "eqMW1tx0edBfoF1T",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5610.png",
@@ -934,7 +938,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092042767,
@@ -945,6 +949,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

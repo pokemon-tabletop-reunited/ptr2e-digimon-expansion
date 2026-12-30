@@ -854,7 +854,9 @@
       "wind-guardians"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "jungle"
+    ],
     "node": {
       "x": 28,
       "y": 69,
@@ -874,7 +876,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "pomumon"
   },
   "_id": "uqq6hC5xfFB1iOH2",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5600.png",
@@ -934,7 +937,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092067757,
@@ -945,6 +948,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

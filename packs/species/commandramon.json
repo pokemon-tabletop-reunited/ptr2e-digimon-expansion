@@ -841,7 +841,11 @@
       "d-brigade"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city",
+      "industrial",
+      "desert"
+    ],
     "node": {
       "x": 32,
       "y": 116,
@@ -925,7 +929,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1771417822723,

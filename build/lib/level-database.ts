@@ -12,7 +12,7 @@ import { PackEntry } from "./types.ts";
 import { ItemSourcePTR2e } from "./compendium-pack.ts";
 import { tupleHasValue } from "./helpers.ts";
 
-const DB_KEYS = ["actors", "items", "journal", "macros", "tables"] as const;
+const DB_KEYS = ["actors", "effects", "items", "journal", "macros", "tables"] as const;
 const EMBEDDED_KEYS = ["items", "pages", "results", "effects"] as const;
 
 class LevelDatabase extends ClassicLevel<string, DBEntry> {
@@ -123,6 +123,8 @@ class LevelDatabase extends ClassicLevel<string, DBEntry> {
                     return "journal";
                 case "RollTable":
                     return "tables";
+                case "ActiveEffect":
+                    return "effects";
                 default: {
                     const key = `${metadata.type.toLowerCase()}s`;
                     if (tupleHasValue(DB_KEYS, key)) {
