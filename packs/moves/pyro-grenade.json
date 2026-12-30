@@ -18,14 +18,15 @@
     "traits": [],
     "actions": [
       {
-        "name": "Fire Grenade",
+        "name": "Pyro Grenade",
         "slug": "fire-grenade",
         "type": "attack",
         "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/6008.png",
         "traits": [
           "digimon",
           "blast-2",
-          "hazard"
+          "hazard",
+          "fling"
         ],
         "cost": {
           "activation": "complex",
@@ -50,10 +51,10 @@
         "offensiveStat": null,
         "defensiveStat": null,
         "predicate": [],
-        "description": "<p>Effect: On Miss, this move scatters in a direction determined by a d8, by an amount equal to the Degrees of Failure to hit vs the primary target and becomes a Hazard of @Trait[blast-2] size. When this happens, delay this move by 3 activations.</p><p>Once the delayed move activates on the initiative, it detonates, resolving this attack as a @Trait[danger-close] attack vs any creatures within the Hazard Area.</p>",
+        "description": "<p>Effect: On Miss, this move scatters as per @Trait[fling] and deploys a Pyro Grenade @Trait[hazard] of @Trait[blast-2] size and then delays this move by 3 activations.</p><p>Once the delayed move activates, it detonates, resolving this attack as a @Trait[danger-close] attack targeting any creatures within the Pyro Grenade @Trait[hazard].</p>",
         "range": {
           "target": "creature",
-          "distance": 8,
+          "distance": 6,
           "unit": "m"
         },
         "power": 85,
@@ -62,7 +63,8 @@
     ],
     "description": "",
     "container": null,
-    "grade": "D"
+    "grade": "D",
+    "regionUuid": null
   },
   "_id": "CzCWyXbUnetsnjzk",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/6008.png",
@@ -75,13 +77,13 @@
   "_stats": {
     "coreVersion": "14.369",
     "systemId": "ptr2e",
-    "systemVersion": "1.7.6.beta",
+    "systemVersion": "1.7.10",
     "createdTime": 1795803517541,
-    "modifiedTime": 1795803517541,
+    "modifiedTime": 1798335526091,
     "lastModifiedBy": "VGuCUKsxs9UY3xDR",
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
   },
-  "sort": 0
+  "sort": 7700000
 }
