@@ -847,10 +847,16 @@
     },
     "eggGroups": [
       "jungle-troopers",
-      "wind-guardians"
+      "wind-guardians",
+      "astral-sentinel"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "forest",
+      "grassland",
+      "mountain",
+      "badland"
+    ],
     "slug": "kiwimon",
     "node": {
       "x": 63,
@@ -938,7 +944,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767136861331,

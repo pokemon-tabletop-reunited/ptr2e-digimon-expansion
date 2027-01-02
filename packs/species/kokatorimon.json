@@ -18,7 +18,8 @@
       "data",
       "champion",
       "bipedal",
-      "rapid"
+      "rapid",
+      "winged"
     ],
     "number": 5472,
     "stats": {
@@ -849,7 +850,11 @@
       "wind-guardians"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "swamp",
+      "jungle",
+      "grassland"
+    ],
     "slug": "kokatorimon",
     "node": {
       "x": 59,
@@ -941,7 +946,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767136990892,

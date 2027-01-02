@@ -852,7 +852,11 @@
       "dragons-roar"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "volcano",
+      "desert",
+      "mountain"
+    ],
     "node": {
       "x": 33,
       "y": 140,
@@ -872,7 +876,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "vorvomon"
   },
   "_id": "SCdY5lrBZiQ0Ks4I",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5631.png",
@@ -932,7 +937,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092085081,
@@ -943,6 +948,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

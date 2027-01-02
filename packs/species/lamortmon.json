@@ -19,7 +19,7 @@
       "ultimate",
       "semi-bipedal",
       "berserker",
-      "jump-9"
+      "jump-8"
     ],
     "number": 5740,
     "stats": {
@@ -880,7 +880,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "lamortmon"
   },
   "_id": "yZjqZrzzeQf8eLfu",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5740.png",
@@ -940,7 +941,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.365",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1785196560688,
@@ -951,6 +952,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

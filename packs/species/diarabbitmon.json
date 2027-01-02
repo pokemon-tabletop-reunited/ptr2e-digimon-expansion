@@ -18,8 +18,9 @@
       "vaccine",
       "mega",
       "bipedal",
-      "jump-9",
-      "rapid"
+      "rapid",
+      "knight",
+      "jump-8"
     ],
     "number": 5835,
     "stats": {
@@ -849,7 +850,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "diarabbitmon"
   },
   "_id": "wXhISnZ9cQrNkNUx",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5835.png",
@@ -920,6 +922,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

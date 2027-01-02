@@ -38,7 +38,7 @@
         ],
         "category": "physical",
         "predicate": [],
-        "description": "<p>Effect: On resolution, sets a Punji Pit Hazard in the target blast area.</p><p>Punji Pit 1 hazards inflict @Affliction[poison 3] and @Tick[-1] to creatures that move into them, or begin their activation in them.</p>",
+        "description": "<p>Effect: On resolution, sets a Punji Pit Hazard in the target blast area.</p><p>Punji Pit 1 hazards inflict @Affliction[poison 3] and @Tick[-1] to creatures that move into them, or end their activation in them.</p>",
         "range": {
           "target": "blast",
           "distance": 5,

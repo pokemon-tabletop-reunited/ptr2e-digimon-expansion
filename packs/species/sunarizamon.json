@@ -847,7 +847,10 @@
       "nature-spirits"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "desert",
+      "beach"
+    ],
     "node": {
       "x": 34,
       "y": 171,
@@ -867,7 +870,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "sunarizamon"
   },
   "_id": "PaOqrQgbhMxlT7Q8",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5628.png",
@@ -927,7 +931,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092077005,
@@ -938,6 +942,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

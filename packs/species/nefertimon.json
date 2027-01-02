@@ -23,12 +23,12 @@
     ],
     "number": 5203,
     "stats": {
-      "hp": 80,
-      "atk": 80,
-      "def": 90,
-      "spa": 110,
-      "spd": 100,
-      "spe": 100
+      "hp": 90,
+      "atk": 90,
+      "def": 100,
+      "spa": 120,
+      "spd": 110,
+      "spe": 110
     },
     "types": [
       "flying",
@@ -957,7 +957,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767311395205,
