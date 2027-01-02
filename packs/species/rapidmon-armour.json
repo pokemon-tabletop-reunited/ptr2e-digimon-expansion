@@ -17,7 +17,9 @@
       "digimon",
       "vaccine",
       "hover",
-      "armour-digimon"
+      "armour-digimon",
+      "royal-knight",
+      "bipedal"
     ],
     "number": 5444,
     "stats": {
@@ -938,7 +940,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767396708270,

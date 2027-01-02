@@ -879,7 +879,7 @@
       ],
       "prerequisites": [
         "item:equipment:ex-veemon-dna",
-        "item:stingmon-dna"
+        "item:equipment:stingmon-dna"
       ]
     }
   },
@@ -940,7 +940,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.2.beta",
         "createdTime": 1775258565355,
