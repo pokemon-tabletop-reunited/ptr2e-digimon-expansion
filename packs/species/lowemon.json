@@ -19,7 +19,9 @@
       "hybrid",
       "champion",
       "bipedal",
-      "wielder"
+      "wielder",
+      "knight",
+      "evil-touch"
     ],
     "number": 5938,
     "stats": {
@@ -868,7 +870,8 @@
       "prerequisites": [
         "item:equipment:human-spirit-of-darkness"
       ]
-    }
+    },
+    "slug": "lowemon"
   },
   "_id": "gM30ClwnRC6BxHJd",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5938.png",
@@ -928,7 +931,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.364",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781740523558,
@@ -939,6 +942,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

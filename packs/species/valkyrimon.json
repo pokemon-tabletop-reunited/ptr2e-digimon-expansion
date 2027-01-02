@@ -18,7 +18,9 @@
       "mega",
       "free",
       "bipedal",
-      "winged"
+      "winged",
+      "knight",
+      "bladed"
     ],
     "number": 5441,
     "stats": {
@@ -926,7 +928,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.2.beta",
         "createdTime": 1769835417402,

@@ -21,7 +21,9 @@
       "arcane",
       "hover",
       "guster",
-      "antibody"
+      "antibody",
+      "knight",
+      "psycher"
     ],
     "number": 5391,
     "stats": {
@@ -929,7 +931,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767308151408,

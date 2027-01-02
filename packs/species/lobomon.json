@@ -18,7 +18,9 @@
       "free",
       "champion",
       "bipedal",
-      "hybrid"
+      "hybrid",
+      "sparkler",
+      "knight"
     ],
     "number": 5209,
     "stats": {
@@ -848,7 +850,10 @@
       "warriors-of-justice"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "city",
+      "mountain"
+    ],
     "slug": "lobomon",
     "node": {
       "x": 62,
@@ -927,7 +932,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767306732530,

@@ -19,7 +19,9 @@
       "mega",
       "bipedal",
       "rapid",
-      "hover"
+      "hover",
+      "knight",
+      "bladed"
     ],
     "number": 5387,
     "stats": {
@@ -926,7 +928,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.2.beta",
         "createdTime": 1773351927489,

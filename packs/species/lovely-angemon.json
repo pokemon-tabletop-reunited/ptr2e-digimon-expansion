@@ -21,7 +21,8 @@
       "well-built",
       "sparkler",
       "glow-3",
-      "detect-evil"
+      "detect-evil",
+      "knight"
     ],
     "number": 5842,
     "stats": {
@@ -843,7 +844,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "lovely-angemon"
   },
   "_id": "j9LbdFHVoC5iaZ2z",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5842.png",
@@ -945,7 +947,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.368",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1785432787380,
@@ -956,6 +958,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

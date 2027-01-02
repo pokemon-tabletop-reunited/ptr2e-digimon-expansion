@@ -18,7 +18,10 @@
       "vaccine",
       "champion",
       "bipedal",
-      "wielder"
+      "wielder",
+      "knight",
+      "bladed",
+      "natural-steel"
     ],
     "number": 6021,
     "stats": {
@@ -807,11 +810,6 @@
           "gen": null
         },
         {
-          "name": "riposte",
-          "level": 25,
-          "gen": null
-        },
-        {
           "name": "upper-hand",
           "level": 23,
           "gen": null
@@ -819,6 +817,11 @@
         {
           "name": "bulk-up",
           "level": 24,
+          "gen": null
+        },
+        {
+          "name": "riposte",
+          "level": 25,
           "gen": null
         },
         {

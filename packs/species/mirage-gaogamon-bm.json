@@ -19,7 +19,10 @@
       "ultra-digimon",
       "bipedal",
       "rapid",
-      "ufo"
+      "ufo",
+      "sparkler",
+      "wielder",
+      "knight"
     ],
     "number": 5535,
     "stats": {
@@ -924,7 +927,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.2.beta",
         "createdTime": 1777030911302,

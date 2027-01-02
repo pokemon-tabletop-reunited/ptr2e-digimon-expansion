@@ -19,7 +19,10 @@
       "hybrid",
       "mega",
       "bipedal",
-      "winged"
+      "winged",
+      "knight",
+      "evil-touch",
+      "wielder"
     ],
     "number": 5948,
     "stats": {
@@ -841,7 +844,8 @@
         "item:equipment:human-spirit-of-darkness",
         "item:equipment:beast-spirit-of-darkness"
       ]
-    }
+    },
+    "slug": "raihimon"
   },
   "_id": "nTr7hRArYz69YnJk",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5948.png",
@@ -901,7 +905,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.364",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781740529915,
@@ -912,6 +916,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
