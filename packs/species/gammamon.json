@@ -848,7 +848,10 @@
       "virus-busters"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "volcano",
+      "city"
+    ],
     "node": {
       "x": 37,
       "y": 229,
@@ -868,7 +871,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "gammamon"
   },
   "_id": "mFlUphksAe4S6LUW",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5622.png",
@@ -928,7 +932,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1781092033859,
@@ -939,6 +943,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

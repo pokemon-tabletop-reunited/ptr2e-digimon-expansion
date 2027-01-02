@@ -861,7 +861,8 @@
     },
     "eggGroups": [
       "nightmare-soldiers",
-      "dragons-roar"
+      "dragons-roar",
+      "astral-sentinel"
     ],
     "genderRatio": -1,
     "habitats": [],
@@ -884,7 +885,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "lamiamon"
   },
   "_id": "gecuGT9eojfzi5Re",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5767.png",
@@ -965,7 +967,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.365",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1785089097203,
@@ -976,6 +978,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

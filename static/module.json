@@ -114,8 +114,8 @@
     {
       "name": "digimon-effects-new",
       "label": "PTR 2e Digimon Effects",
-      "path": "packs/effects-new",
-      "type": "Item",
+      "path": "packs/digimon-effects-new",
+      "type": "ActiveEffect",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -159,6 +159,7 @@
         "digimon-perks",
         "digimon-gear",
         "digimon-moves",
+        "digimon-effects-new",
         "digimon-effects",
         "digimon-summons"
       ]

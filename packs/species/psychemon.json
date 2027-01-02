@@ -962,7 +962,12 @@
       "nature-spirits"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "jungle",
+      "field",
+      "grassland",
+      "ruin"
+    ],
     "slug": "psychemon",
     "node": {
       "x": 35,
@@ -1050,7 +1055,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.5.0.beta",
         "createdTime": 1767396303257,

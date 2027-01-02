@@ -872,7 +872,12 @@
       "wind-guardians"
     ],
     "genderRatio": -1,
-    "habitats": [],
+    "habitats": [
+      "forest",
+      "woodland",
+      "mountain",
+      "field"
+    ],
     "slug": "falcomon",
     "node": {
       "x": 28,
@@ -958,7 +963,7 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "14.363",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.4.12.beta",
         "createdTime": 1767096054845,
