@@ -22,7 +22,8 @@
       "freezer",
       "ice-stallion",
       "hover",
-      "psycher"
+      "psycher",
+      "knight"
     ],
     "number": 5807,
     "stats": {
@@ -857,7 +858,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "hexeblaumon"
   },
   "_id": "d9NMWFmYcDEZ3jJ8",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5807.png",
@@ -938,7 +940,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "14.365",
+        "coreVersion": "14.369",
         "systemId": "ptr2e",
         "systemVersion": "1.7.6.beta",
         "createdTime": 1786099668816,
@@ -949,6 +951,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }

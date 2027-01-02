@@ -856,7 +856,8 @@
           ]
         }
       ]
-    }
+    },
+    "slug": "zephagamon"
   },
   "_id": "dD8yX9OQXdAf1kvK",
   "img": "modules/ptr2e-digimon-expansion/img/crystal-sprites/5824.png",
@@ -927,6 +928,5 @@
         "exportSource": null
       }
     }
-  ],
-  "flags": {}
+  ]
 }
